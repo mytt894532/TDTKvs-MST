@@ -207,7 +207,7 @@ const wizardQuestions = [
 const interestLevels = [
     { label: "Rất Thích", weight: 3 },
     { label: "Thích", weight: 2 },
-    { label: "Hơi Thích", weight: 1 },
+    { label: "Bình Thường", weight: 1 },
     { label: "Không Thích", weight: 0 }
 ];
 
