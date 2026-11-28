@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chọn Nghề Phù Hợp - Phân Tích & Định Hướng Nghề Nghiệp</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">Chọn Nghề Phù Hợp</div>
+            <nav class="nav-links">
+                <button class="nav-btn active" onclick="switchTab('quiz', this)">1. Khám phá & Định hướng</button>
+                <button class="nav-btn" onclick="switchTab('careers', this)">2. Phân tích & So sánh ngành</button>
+                <button class="nav-btn locked-tab" onclick="switchTab('mentors', this)">3. Mentor 🔒</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Phân Tích Năng Lực – Định Hướng Nghề Nghiệp</h1>
+            <p>Phân tích sở thích, tư duy và năng lực của mỗi cá nhân với từng ngành nghề.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="tab-quiz" class="tab-content active">
+            <div class="card wizard-card">
+                <div class="progress-header">
+                    <span class="progress-label">Tiến trình</span>
+                    <span id="quiz-progress-text" class="progress-count">1 / 20</span>
+                </div>
+                <div class="progress-track">
+                    <div id="quiz-progress-bar" class="progress-fill" style="width: 5%;"></div>
+                </div>
+                
+                <p class="subtitle" style="margin-top: 14px;">Chọn mức độ phù hợp với bạn cho từng nội dung dưới đây để có kết quả phân tích sát nhất.</p>
+
+                <div id="single-question-box"></div>
+                <div class="wizard-actions">
+                    <button type="button" id="btn-prev-q" class="btn-secondary" onclick="prevQuestion()" disabled>Trước</button>
+                    <button type="button" id="btn-next-q" class="btn-primary" onclick="nextQuestion()">Tiếp theo</button>
+                </div>
+                
+                <div id="quiz-result" class="result-box hidden"></div>
+            </div>
+        </section>
+
+        <section id="tab-careers" class="tab-content">
+            <div class="card">
+                <h2>Phân tích chi tiết & So sánh ngành nghề</h2>
+                <p class="subtitle">Khám phá các ngành nghề thuộc nhiều lĩnh vực, lọc theo nhóm năng lực hoặc so sánh sự đặt biệt của 2 ngành.</p>
+
+                <div class="compare-controls">
+                    <select id="compare-select-1"></select>
+                    <span>VS</span>
+                    <select id="compare-select-2"></select>
+                    <button class="btn-primary" onclick="compareCareers()">So sánh chi tiết</button>
+                </div>
+
+                <div id="compare-result" class="compare-table-wrapper hidden"></div>
+
+                <hr class="divider">
+
+                <div class="filter-bar">
+                    <label for="career-filter">Phân loại theo nhóm định hướng:</label>
+                    <select id="career-filter" onchange="renderCareers()">
+                        <option value="all">Tất cả ngành nghề (16 ngành)</option>
+                        <option value="tech">Công nghệ & Dữ liệu</option>
+                        <option value="eng">Kỹ thuật, Hàng không & Khoa học ứng dụng</option>
+                        <option value="biz">Kinh tế, Tài chính & Vận hành</option>
+                        <option value="social">Pháp luật, Giáo dục & Xã hội</option>
+                        <option value="creative">Thiết kế, Kiến trúc & Truyền thông</option>
+                    </select>
+                </div>
+
+                <div id="career-list" class="grid-cards"></div>
+            </div>
+        </section>
+
+        <section id="tab-mentors" class="tab-content">
+            <div class="card locked-card">
+                <div class="locked-badge">🔒 CHỨC NĂNG CHƯA MỞ KHÓA</div>
+                <h2>Góc kết nối Mentor & Chat AI </h2>
+                <p class="subtitle">Tính năng trong quá trình phát triển</p>
+
+                <div class="mentor-preview-grid">
+                    <div class="mentor-placeholder">
+                        <div class="lock-icon">🔒</div>
+                        <h3>Danh sách Mentor theo ngành</h3>
+                        <p>Dự kiến hiển thị hồ sơ mentor đi trước, chuyên môn và lĩnh vực hỗ trợ tư vấn.</p>
+                        <span class="status-tag">Chưa mở khóa</span>
+                    </div>
+                    <div class="mentor-placeholder">
+                        <div class="lock-icon">🔒</div>
+                        <h3>Đặt câu hỏi định hướng</h3>
+                        <p>Dự kiến cho phép gửi câu hỏi gắn với kết quả phân tích năng lực cá nhân.</p>
+                        <span class="status-tag">Chưa mở khóa</span>
+                    </div>
+                    <div class="mentor-placeholder">
+                        <div class="lock-icon">🔒</div>
+                        <h3>Chat cùng AI</h3>
+                        <p>Dự kiến trao đổi và trò chuyện cùng AI</p>
+                        <span class="status-tag">Chưa mở khóa</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Nền tảng phân tích năng lực cá nhân & Định hướng ngành nghề.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
