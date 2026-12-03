@@ -560,42 +560,46 @@ const vnRegionLabels = {
 const vnUniCatalog = {
     "software-sys": {
         bac: [
-            { name: "ĐH Công nghệ - ĐHQGHN", loc: "Hà Nội" },
-            { name: "ĐH Bách khoa Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Công nghệ - ĐHQGHN", loc: "Hà Nội" },
+            { name: "Đại học Bách khoa Hà Nội", loc: "Hà Nội" },
             { name: "Học viện Công nghệ Bưu chính Viễn thông", loc: "Hà Nội" },
-            { name: "ĐH Công nghệ Thông tin và Truyền thông - ĐH Thái Nguyên", loc: "Thái Nguyên" },
-            { name: "ĐH Hàng hải Việt Nam", loc: "Hải Phòng" }
+            { name: "Trường đại học Công nghiệp Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Giao thông vận tải", loc: "Hà Nội" },
+            { name: "Học viện Kỹ thuật Quân sự", loc: "Hà Nội" }
         ],
         trung: [
-            { name: "ĐH Vinh", loc: "Nghệ An" },
-            { name: "ĐH Khoa học - ĐH Huế", loc: "Huế" },
-            { name: "ĐH Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" },
-            { name: "ĐH Công nghệ Thông tin và Truyền thông Việt - Hàn", loc: "Đà Nẵng" },
+            { name: "Trường Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường Đại học Khoa học – Đại học Huế", loc: "Huế" },
+            { name: "Trường Đại học Bách Khoa - Đại học Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường đại học Duy Tân", loc: "Đà Nẵng" },
+            { name: "Trường đại học FPT Đà Nẵng", loc: "Đà Nẵng" },
             { name: "ĐH Quy Nhơn", loc: "Bình Định" }
         ],
         nam: [
-            { name: "ĐH Công nghệ Thông tin - ĐHQG TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Bách khoa - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Trường Đại học Công nghệ Thông tin – ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Trường Đại học Bách khoa – ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Trường Đại học Khoa học Tự nhiên – ĐHQG TP.HCM", loc: "TP.HCM" },
             { name: "ĐH Sư phạm Kỹ thuật TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Thủ Dầu Một", loc: "Bình Dương" },
+            { name: "Trường Đại học Tôn Đức Thắng", loc: "TP.HCM" },
             { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
         ]
     },
     "ai-data": {
         bac: [
-            { name: "ĐH Công nghệ - ĐHQGHN", loc: "Hà Nội" },
-            { name: "ĐH Bách khoa Hà Nội", loc: "Hà Nội" },
-            { name: "ĐH Kinh tế Quốc dân", loc: "Hà Nội" },
-            { name: "ĐH Công nghệ Thông tin và Truyền thông - ĐH Thái Nguyên", loc: "Thái Nguyên" }
+            { name: "Đại học Bách khoa Hà Nội", loc: "Hà Nội" },
+            { name: "Đại học Kinh tế quốc dân", loc: "Hà Nội" },
+            { name: "Đại học Khoa học tự nhiên - ĐHQGHN", loc: "Hà Nội" },
+            { name: "Trường đại học Công nghệ - ĐHQGHN", loc: "Hà Nội" }
         ],
         trung: [
-            { name: "ĐH Khoa học - ĐH Huế", loc: "Huế" },
-            { name: "ĐH Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" },
-            { name: "ĐH Công nghệ Thông tin và Truyền thông Việt - Hàn", loc: "Đà Nẵng" }
+            { name: "Trường Đại Học Khoa Học - Đại học Huế", loc: "Huế" },
+            { name: "Trường Đại học Bách Khoa - Đại học Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Khoa Kỹ thuật và Công nghệ - Đại học Huế", loc: "Huế" }
         ],
         nam: [
-            { name: "ĐH Khoa học Tự nhiên - ĐHQG TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Công nghệ Thông tin - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Trường Đại học Khoa học Tự nhiên – ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Trường Đại học Công nghệ Thông tin – ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Trường Đại học Bách khoa – ĐHQG TP.HCM", loc: "TP.HCM" },
             { name: "ĐH Kinh tế TP.HCM (UEH)", loc: "TP.HCM & Vĩnh Long" },
             { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
         ]
@@ -837,15 +841,20 @@ const vnUniCatalog = {
     "media-content": {
         bac: [
             { name: "Học viện Báo chí và Tuyên truyền", loc: "Hà Nội" },
-            { name: "ĐH Khoa học Xã hội và Nhân văn - ĐHQGHN", loc: "Hà Nội" }
+            { name: "Trường đại học Khoa học Xã hội và Nhân văn - ĐHQGHN", loc: "Hà Nội" },
+            { name: "Học viện Công nghệ Bưu chính Viễn thông", loc: "Hà Nội" },
+            { name: "Trường đại học Hà Nội", loc: "Hà Nội" },
+            { name: "Học viện Phụ nữ Việt Nam", loc: "Hà Nội" },
         ],
         trung: [
-            { name: "ĐH Khoa học - ĐH Huế", loc: "Huế" },
-            { name: "ĐH Duy Tân", loc: "Đà Nẵng" }
+            { name: "Khoa Quốc tế - Đại học Huế", loc: "Huế" },
+            { name: "Trường đại học Duy Tân", loc: "Đà Nẵng" }
         ],
         nam: [
-            { name: "ĐH Khoa học Xã hội và Nhân văn - ĐHQG TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Văn Lang", loc: "TP.HCM" },
+            { name: "Trường Đại Học Khoa Học Xã Hội và Nhân Văn TPHCM - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Học Viện Công Nghệ Bưu Chính Viễn Thông", loc: "TP.HCM" },
+            { name: "Trường đại học công nghệ TP. Hồ Chí Minh (HUTECH)", loc: "TP.HCM" },
+            { name: "Trường đại học Văn Lang", loc: "TP.HCM" },
             { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
         ]
     }
@@ -855,7 +864,7 @@ function initUniversities() {
     const select = document.getElementById("uni-career-filter");
     if (!select) return;
 
-    select.innerHTML = `<option value="all">Tất cả ngành nghề (16 ngành)</option>` +
+    select.innerHTML = `<option value="all">Tất cả ngành nghề</option>` +
         careersData.map(c => `<option value="${c.id}">${c.name}</option>`).join("");
 
     renderUniversities();
