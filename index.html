@@ -7,53 +7,58 @@
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
-
 <body>
     <header class="navbar">
         <div class="container nav-content">
             <div class="logo">Chọn Nghề Phù Hợp</div>
             <nav class="nav-links">
-                <button class="nav-btn active" onclick="switchTab('quiz', this)">1. Khám phá & Định hướng</button>
-                <button class="nav-btn" onclick="switchTab('careers', this)">2. Phân tích & So sánh ngành</button>
-                <button class="nav-btn locked-tab" onclick="switchTab('mentors', this)">3. Mentor 🔒</button>
+                <button class="nav-btn active" onclick="switchTab('quiz', this)">Khám phá & Định hướng</button>
+                <button class="nav-btn" onclick="switchTab('careers', this)">Phân tích & So sánh ngành</button>
+                <button class="nav-btn" onclick="switchTab('universities', this)">Gợi ý trường đại học</button>
+                <button class="nav-btn" onclick="switchTab('mentors', this)">Chat</button>
+                <button class="nav-btn locked-tab" onclick="switchTab('jobs', this)">Tuyển dụng 🔒</button>
             </nav>
         </div>
     </header>
 
+    <!-- Banner -->
     <section class="hero">
         <div class="container">
             <h1>Phân Tích Năng Lực – Định Hướng Nghề Nghiệp</h1>
-            <p>Phân tích sở thích, tư duy và năng lực của mỗi cá nhân với từng ngành nghề.</p>
+            <p>Khám phá điểm mạnh từ thói quen hằng ngày để tìm ra nhóm ngành và ngôi trường đại học phù hợp nhất với bạn. </p>
         </div>
     </section>
 
     <main class="container">
+        <!-- TAB 1: KHÁM PHÁ & ĐỊNH HƯỚNG -->
         <section id="tab-quiz" class="tab-content active">
             <div class="card wizard-card">
                 <div class="progress-header">
                     <span class="progress-label">Tiến trình</span>
-                    <span id="quiz-progress-text" class="progress-count">1 / 20</span>
+                    <span id="quiz-progress-text" class="progress-count">1 / 10</span>
                 </div>
                 <div class="progress-track">
-                    <div id="quiz-progress-bar" class="progress-fill" style="width: 5%;"></div>
+                    <div id="quiz-progress-bar" class="progress-fill" style="width: 10%;"></div>
                 </div>
-                
-                <p class="subtitle" style="margin-top: 14px;">Chọn mức độ phù hợp với bạn cho từng nội dung dưới đây để có kết quả phân tích sát nhất.</p>
+
+                <p class="subtitle" style="margin-top: 14px;">Chọn phương án phù hợp nhất với bạn trong từng tình huống dưới đây.</p>
 
                 <div id="single-question-box"></div>
+
                 <div class="wizard-actions">
                     <button type="button" id="btn-prev-q" class="btn-secondary" onclick="prevQuestion()" disabled>Trước</button>
                     <button type="button" id="btn-next-q" class="btn-primary" onclick="nextQuestion()">Tiếp theo</button>
                 </div>
-                
+
                 <div id="quiz-result" class="result-box hidden"></div>
             </div>
         </section>
 
+        <!-- TAB 2: PHÂN TÍCH & SO SÁNH NGÀNH NGHỀ -->
         <section id="tab-careers" class="tab-content">
             <div class="card">
                 <h2>Phân tích chi tiết & So sánh ngành nghề</h2>
-                <p class="subtitle">Khám phá các ngành nghề thuộc nhiều lĩnh vực, lọc theo nhóm năng lực hoặc so sánh sự đặt biệt của 2 ngành.</p>
+                <p class="subtitle">Khám phá 16 ngành nghề theo nhóm định hướng.</p>
 
                 <div class="compare-controls">
                     <select id="compare-select-1"></select>
@@ -66,15 +71,16 @@
 
                 <hr class="divider">
 
-                <div class="filter-bar">
+                <!-- Bộ lọc nhóm ngành -->
+                 <div class="filter-bar full-width-filter">
                     <label for="career-filter">Phân loại theo nhóm định hướng:</label>
                     <select id="career-filter" onchange="renderCareers()">
-                        <option value="all">Tất cả ngành nghề (16 ngành)</option>
-                        <option value="tech">Công nghệ & Dữ liệu</option>
-                        <option value="eng">Kỹ thuật, Hàng không & Khoa học ứng dụng</option>
-                        <option value="biz">Kinh tế, Tài chính & Vận hành</option>
-                        <option value="social">Pháp luật, Giáo dục & Xã hội</option>
-                        <option value="creative">Thiết kế, Kiến trúc & Truyền thông</option>
+                        <option value="all">Tất cả ngành nghề</option>
+                        <option value="tech">Công nghệ và Dữ liệu</option>
+                        <option value="eng">Kỹ thuật, Hàng không và Khoa học ứng dụng</option>
+                        <option value="biz">Kinh tế, Tài chính và Vận hành</option>
+                        <option value="social">Pháp luật, Giáo dục, Sức khỏe và Xã hội</option>
+                        <option value="creative">Thiết kế, Kiến trúc và Truyền thông</option>
                     </select>
                 </div>
 
@@ -82,31 +88,117 @@
             </div>
         </section>
 
+        <!-- TAB 3: GỢI Ý TRƯỜNG ĐẠI HỌC -->
+        <section id="tab-universities" class="tab-content">
+            <div class="card">
+                <h2>Gợi ý trường đại học tại Việt Nam</h2>
+                <p class="subtitle">Chọn ngành nghề và khu vực Bắc – Trung – Nam để xem danh sách các trường đào tạo tiêu biểu.</p>
+
+                <div class="uni-toolbar">
+                    <div class="filter-bar uni-filter-item">
+                        <label for="uni-career-filter">Ngành nghề:</label>
+                        <select id="uni-career-filter" onchange="renderUniversities()"></select>
+                    </div>
+                    
+                    <div class="filter-bar uni-filter-item">
+                        <label for="uni-region-filter">Khu vực:</label>
+                        <select id="uni-region-filter" onchange="renderUniversities()">
+                            <option value="all">Tất cả</option>
+                            <option value="bac">Miền Bắc</option>
+                            <option value="trung">Miền Trung</option>
+                            <option value="nam">Miền Nam</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="university-list" class="uni-horizontal-list"></div>
+            </div>
+        </section>
+
+        <!-- TAB 4: CHAT -->
         <section id="tab-mentors" class="tab-content">
-            <div class="card locked-card">
-                <div class="locked-badge">🔒 CHỨC NĂNG CHƯA MỞ KHÓA</div>
-                <h2>Góc kết nối Mentor & Chat AI </h2>
-                <p class="subtitle">Tính năng trong quá trình phát triển</p>
+            <div class="card">
+                <h2>Trung tâm Chat & Hỗ trợ định hướng</h2>
+                <p class="subtitle">Chọn một kênh bên dưới để trao đổi. Các tính năng kết nối Mentor và đặt câu hỏi cộng đồng đang trong quá trình phát triển, bạn có thể chat cùng AI ngay lúc này.</p>
 
                 <div class="mentor-preview-grid">
-                    <div class="mentor-placeholder">
+                    <div class="mentor-placeholder locked-slot">
                         <div class="lock-icon">🔒</div>
-                        <h3>Danh sách Mentor theo ngành</h3>
-                        <p>Dự kiến hiển thị hồ sơ mentor đi trước, chuyên môn và lĩnh vực hỗ trợ tư vấn.</p>
-                        <span class="status-tag">Chưa mở khóa</span>
+                        <h3>Mentor</h3>
+                        <p>Kết nối trao đổi 1-1 với mentor đi trước và cựu sinh viên theo từng nhóm ngành.</p>
+                        <span class="status-tag">Đang khóa</span>
                     </div>
-                    <div class="mentor-placeholder">
+
+                    <div class="mentor-placeholder locked-slot">
                         <div class="lock-icon">🔒</div>
-                        <h3>Đặt câu hỏi định hướng</h3>
-                        <p>Dự kiến cho phép gửi câu hỏi gắn với kết quả phân tích năng lực cá nhân.</p>
-                        <span class="status-tag">Chưa mở khóa</span>
+                        <h3>Đặt câu hỏi</h3>
+                        <p>Gửi câu hỏi định hướng ngành học, lộ trình và chọn trường để cộng đồng cùng nhau giải đáp.</p>
+                        <span class="status-tag">Đang khóa</span>
                     </div>
-                    <div class="mentor-placeholder">
-                        <div class="lock-icon">🔒</div>
+
+                    <div id="ai-chat-card" class="mentor-placeholder ai-active-slot" onclick="openAiChat()">
+                        <div class="lock-icon">🤖</div>
                         <h3>Chat cùng AI</h3>
-                        <p>Dự kiến trao đổi và trò chuyện cùng AI</p>
-                        <span class="status-tag">Chưa mở khóa</span>
+                        <p>Hỏi đáp nhanh về các ngành nghề, tiêu chí so sánh ngành và trường đại học tại Việt Nam.</p>
+                        <span class="status-tag ai-tag">Bấm để chat ngay</span>
                     </div>
+                </div>
+
+                <div id="ai-chat-panel" class="ai-chat-panel hidden">
+                    <div class="ai-chat-header">
+                        <div>
+                            <strong>Trợ lý AI Định hướng nghề nghiệp</strong>
+                            <span class="ai-online-dot">• Sẵn sàng hỗ trợ</span>
+                        </div>
+                        <button type="button" class="btn-secondary ai-close-btn" onclick="closeAiChat()">Thu gọn</button>
+                    </div>
+
+                    <div class="ai-quick-prompts">
+                        <button type="button" class="ai-chip" onclick="sendQuickAiPrompt('Tóm tắt kết quả trắc nghiệm của tôi')">Kết quả trắc nghiệm của tôi</button>
+                        <button type="button" class="ai-chip" onclick="sendQuickAiPrompt('Tư vấn nhóm Công nghệ & Dữ liệu')">Nhóm Công nghệ & Dữ liệu</button>
+                        <button type="button" class="ai-chip" onclick="sendQuickAiPrompt('So sánh Kinh tế và Kỹ thuật')">So sánh Kinh tế vs Kỹ thuật</button>
+                        <button type="button" class="ai-chip" onclick="sendQuickAiPrompt('Gợi ý trường đại học Bắc - Trung - Nam')">Trường ĐH Bắc - Trung - Nam</button>
+                    </div>
+
+                    <div id="ai-chat-messages" class="ai-chat-messages"></div>
+
+                    <form class="ai-chat-form" onsubmit="handleAiChatSubmit(event)">
+                        <input id="ai-chat-input" type="text" placeholder="Nhập câu hỏi về ngành nghề, kỹ năng hoặc trường đại học..." autocomplete="off">
+                        <button type="submit" class="btn-primary">Gửi</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 5: TUYỂN DỤNG (CHỨC NĂNG ĐANG KHÓA) -->
+        <section id="tab-jobs" class="tab-content">
+            <div class="card locked-card">
+                <div class="locked-badge">🔒 CHỨC NĂNG ĐANG PHÁT TRIỂN</div>
+                <h2>Cơ hội thực tập & Tuyển dụng theo ngành</h2>
+                <p class="subtitle">Hỗ trợ lọc cơ hội việc làm, thực tập theo ngành nghề ở khu vực Bắc – Trung – Nam.</p>
+                
+                <div class="uni-toolbar">
+                    <div class="filter-bar uni-filter-item">
+                        <label for="job-career-filter">Ngành nghề:</label>
+                        <select id="job-career-filter"></select>
+                    </div>
+                    
+                    <div class="filter-bar uni-filter-item">
+                        <label for="job-region-filter">Khu vực:</label>
+                        <select id="job-region-filter">
+                            <option value="all">Tất cả miền</option>
+                            <option value="bac">Miền Bắc</option>
+                            <option value="trung">Miền Trung</option>
+                            <option value="nam">Miền Nam</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="jobs-locked-box">
+                    <div class="lock-icon">🔒</div>
+                    <h3>Tính năng Tuyển dụng đang khóa</h3>
+                    <p>Dữ liệu việc làm và thực tập theo từng ngành nghề, khu vực đang trong giai đoạn phát triển và sẽ được mở khóa ở phiên bản tiếp theo.</p>
+                    <span class="status-tag">Đang phát triển</span>
                 </div>
             </div>
         </section>
@@ -114,7 +206,7 @@
 
     <footer>
         <div class="container">
-            <p>Nền tảng phân tích năng lực cá nhân & Định hướng ngành nghề.</p>
+            <p>Nền tảng “Chọn nghề phù hợp” – Phân tích năng lực cá nhân & Định hướng ngành nghề.</p>
         </div>
     </footer>
 

@@ -1,227 +1,333 @@
 const careersData = [
     {
         id: "software-sys",
-        name: "Phát triển phần mềm & Hệ thống",
+        name: "Phát triển phần mềm và Hệ thống",
         group: "tech",
-        groupLabel: "Công nghệ & Dữ liệu",
+        groupLabel: "Công nghệ và Dữ liệu",
         fitFor: "Người thích xây dựng sản phẩm số, tư duy logic rõ ràng và làm việc với hệ thống.",
         tasks: "Thiết kế, lập trình ứng dụng, kiểm thử, tối ưu hiệu năng và duy trì hệ thống vận hành.",
         skills: "Tư duy giải quyết vấn đề, thuật toán, đọc tài liệu kỹ thuật, phối hợp làm việc nhóm.",
         environment: "Doanh nghiệp phần mềm, đội sản phẩm số, mô hình linh hoạt theo dự án.",
-        outlook: "Nhu cầu ổn định ở các tổ chức chuyển đổi số, tài chính và dịch vụ trực tuyến."
+        outlook: "Nhu cầu ổn định ở các tổ chức chuyển đổi số, tài chính và dịch vụ trực tuyến.",
     },
     {
         id: "ai-data",
-        name: "Trí tuệ nhân tạo & Khoa học dữ liệu",
+        name: "Trí tuệ nhân tạo và Khoa học dữ liệu",
         group: "tech",
-        groupLabel: "Công nghệ & Dữ liệu",
+        groupLabel: "Công nghệ và Dữ liệu",
         fitFor: "Người mạnh về tư duy định lượng, thích tìm quy luật từ dữ liệu và bài toán dự báo.",
         tasks: "Thu thập, làm sạch dữ liệu, xây dựng mô hình phân tích và ứng dụng AI vào thực tế.",
         skills: "Toán thống kê, tư duy dữ liệu, lập trình, tư duy kiểm chứng giả thuyết.",
         environment: "Phòng phân tích dữ liệu, bộ phận R&D, doanh nghiệp ứng dụng công nghệ số.",
-        outlook: "Phát triển mạnh khi doanh nghiệp ra quyết định dựa trên dữ liệu và tự động hóa."
+        outlook: "Phát triển mạnh khi doanh nghiệp ra quyết định dựa trên dữ liệu và tự động hóa.",
     },
     {
         id: "sec-iot",
-        name: "An toàn thông tin & IoT",
+        name: "An toàn thông tin và IoT",
         group: "tech",
-        groupLabel: "Công nghệ & Dữ liệu",
+        groupLabel: "Công nghệ và Dữ liệu",
         fitFor: "Người cẩn trọng, thích bảo vệ hệ thống hoặc kết nối cảm biến với thiết bị thực tế.",
         tasks: "Giám sát bảo mật hệ thống, xử lý sự cố mạng, lập trình thiết bị IoT và truyền dữ liệu.",
         skills: "Tư duy hệ thống, tính kỷ luật, khả năng tìm lỗi chi tiết và giữ bình tĩnh khi xử lý sự cố.",
         environment: "Hạ tầng mạng, doanh nghiệp thiết bị thông minh, trung tâm vận hành hệ thống.",
-        outlook: "Quan trọng cùng sự mở rộng của thiết bị kết nối và yêu cầu bảo vệ dữ liệu."
+        outlook: "Quan trọng cùng sự mở rộng của thiết bị kết nối và yêu cầu bảo vệ dữ liệu.",
     },
 
     {
         id: "aerospace",
         name: "Kỹ thuật Hàng không",
         group: "eng",
-        groupLabel: "Kỹ thuật, Hàng không & Khoa học ứng dụng",
+        groupLabel: "Kỹ thuật, Hàng không và Khoa học ứng dụng",
         fitFor: "Người mê Vật lý bay, khí động học, kết cấu chính xác và làm việc theo chuẩn an toàn cao.",
         tasks: "Phân tích khí động học, kết cấu tàu bay, bảo dưỡng kỹ thuật và kiểm tra tiêu chuẩn an toàn.",
         skills: "Cơ học, nhiệt học, toán kỹ thuật, tính tỉ mỉ cao và tuân thủ quy trình nghiêm ngặt.",
         environment: "Đơn vị kỹ thuật hàng không, cơ khí chính xác, phòng mô phỏng và bảo dưỡng.",
-        outlook: "Đặc thù cao, gắn với vận tải hàng không, bảo dưỡng kỹ thuật và công nghiệp chính xác."
+        outlook: "Đặc thù cao, gắn với vận tải hàng không, bảo dưỡng kỹ thuật và công nghiệp chính xác.",
     },
     {
         id: "mech-auto-semi",
-        name: "Cơ khí, Tự động hóa & Bán dẫn",
+        name: "Cơ khí, Tự động hóa và Bán dẫn",
         group: "eng",
-        groupLabel: "Kỹ thuật, Hàng không & Khoa học ứng dụng",
+        groupLabel: "Kỹ thuật, Hàng không và Khoa học ứng dụng",
         fitFor: "Người thích cơ chế vận hành vật lý, máy móc, dây chuyền tự động hoặc linh kiện vi mạch.",
         tasks: "Thiết kế chi tiết cơ khí, lập trình điều khiển tự động, kiểm thử thiết bị hoặc quy trình bán dẫn.",
         skills: "Nền tảng Toán Lý vững, tư duy mô hình hóa, đọc bản vẽ kỹ thuật và thực hành phòng lab.",
         environment: "Nhà máy sản xuất, xưởng tự động hóa, phòng thí nghiệm và doanh nghiệp kỹ thuật.",
-        outlook: "Gắn với sản xuất công nghiệp hiện đại, tự động hóa và chuỗi cung ứng công nghệ lõi."
+        outlook: "Gắn với sản xuất công nghiệp hiện đại, tự động hóa và chuỗi cung ứng công nghệ lõi.",
     },
     {
         id: "math-phys-quant",
-        name: "Toán ứng dụng, Vật lý & Phân tích định lượng",
+        name: "Toán ứng dụng, Vật lý và Phân tích định lượng",
         group: "eng",
-        groupLabel: "Kỹ thuật, Hàng không & Khoa học ứng dụng",
+        groupLabel: "Kỹ thuật, Hàng không và Khoa học ứng dụng",
         fitFor: "Người yêu thích con số, quy luật tự nhiên, mô hình toán học và đánh giá rủi ro định lượng.",
         tasks: "Xây dựng mô hình tính toán, phân tích dữ liệu định lượng, đánh giá rủi ro và tối ưu bài toán.",
         skills: "Tư duy trừu tượng, xác suất thống kê, lập luận chặt chẽ và độ chính xác cao.",
         environment: "Viện nghiên cứu, khối phân tích rủi ro tài chính, mô phỏng và dự báo.",
-        outlook: "Nền tảng rộng để đi sâu vào nghiên cứu, mô hình hóa hoặc phân tích định lượng."
+        outlook: "Nền tảng rộng để đi sâu vào nghiên cứu, mô hình hóa hoặc phân tích định lượng.",
     },
 
     {
         id: "fin-bank-acc",
-        name: "Tài chính, Ngân hàng & Kế toán",
+        name: "Tài chính, Ngân hàng và Kế toán",
         group: "biz",
-        groupLabel: "Kinh tế, Tài chính & Vận hành",
+        groupLabel: "Kinh tế, Tài chính và Vận hành",
         fitFor: "Người cẩn thận với con số, thích quản lý dòng tiền, đánh giá hiệu quả tài chính và tuân thủ chuẩn mực.",
         tasks: "Quản trị tài chính, phân tích tín dụng, lập báo cáo kế toán, kiểm soát chi phí và dòng tiền.",
         skills: "Tư duy số liệu, tính chính xác, hiểu biết quy định tài chính và khả năng lập kế hoạch.",
         environment: "Ngân hàng, công ty tài chính, kiểm toán, phòng tài chính kế toán doanh nghiệp.",
-        outlook: "Ổn định và luôn cần thiết cho mọi tổ chức có hoạt động tài chính, đầu tư và kế toán."
+        outlook: "Ổn định và luôn cần thiết cho mọi tổ chức có hoạt động tài chính, đầu tư và kế toán.",
     },
     {
         id: "biz-mkt-ecom",
-        name: "Kinh doanh, Marketing & Thương mại điện tử",
+        name: "Kinh doanh, Marketing và Thương mại điện tử",
         group: "biz",
-        groupLabel: "Kinh tế, Tài chính & Vận hành",
+        groupLabel: "Kinh tế, Tài chính và Vận hành",
         fitFor: "Người thích thị trường, hành vi mua sắm, bán hàng, xây dựng thương hiệu và tối ưu doanh thu.",
         tasks: "Nghiên cứu thị trường, lập kế hoạch kinh doanh, triển khai chiến dịch marketing và bán hàng số.",
         skills: "Giao tiếp, nắm bắt xu hướng, đọc chỉ số kinh doanh, linh hoạt và thuyết phục.",
         environment: "Doanh nghiệp thương mại, sàn thương mại điện tử, công ty tiêu dùng và agency.",
-        outlook: "Rộng mở ở nhiều ngành hàng, đòi hỏi cập nhật liên tục kênh bán và hành vi khách hàng."
+        outlook: "Rộng mở ở nhiều ngành hàng, đòi hỏi cập nhật liên tục kênh bán và hành vi khách hàng.",
     },
     {
         id: "logistics-scm",
-        name: "Logistics & Quản trị chuỗi cung ứng",
+        name: "Logistics và Quản trị chuỗi cung ứng",
         group: "biz",
-        groupLabel: "Kinh tế, Tài chính & Vận hành",
+        groupLabel: "Kinh tế, Tài chính và Vận hành",
         fitFor: "Người giỏi điều phối, thích tối ưu thời gian, chi phí và dòng chảy hàng hóa từ đầu đến cuối.",
         tasks: "Điều phối vận tải, quản lý kho bãi, xuất nhập khẩu, dự báo nhu cầu và tối ưu chuỗi cung ứng.",
         skills: "Tư duy vận hành hệ thống, đàm phán, xử lý tình huống phát sinh và ngoại ngữ nghiệp vụ.",
         environment: "Doanh nghiệp logistics, xuất nhập khẩu, cảng, kho vận và chuỗi sản xuất phân phối.",
-        outlook: "Gắn trực tiếp với giao thương, xuất nhập khẩu và hệ thống phân phối hàng hóa."
+        outlook: "Gắn trực tiếp với giao thương, xuất nhập khẩu và hệ thống phân phối hàng hóa.",
     },
 
     {
         id: "law",
-        name: "Luật & Tư vấn pháp lý",
+        name: "Luật",
         group: "social",
-        groupLabel: "Pháp luật, Giáo dục & Xã hội",
+        groupLabel: "Pháp luật, Giáo dục, Sức khỏe và Xã hội",
         fitFor: "Người thích lập luận chặt chẽ, đọc hiểu văn bản quy phạm, tranh luận có căn cứ và bảo vệ quyền lợi.",
         tasks: "Nghiên cứu quy định pháp luật, soạn thảo hợp đồng, tư vấn tuân thủ và giải quyết tranh chấp.",
         skills: "Tư duy logic pháp lý, đọc hiểu sâu, viết lập luận rõ ràng, cẩn trọng và khách quan.",
         environment: "Văn phòng luật, pháp chế doanh nghiệp, cơ quan hành chính, tư pháp và trọng tài.",
-        outlook: "Cần thiết khi doanh nghiệp và giao dịch xã hội ngày càng chú trọng tuân thủ pháp luật."
+        outlook: "Cần thiết khi doanh nghiệp và giao dịch xã hội ngày càng chú trọng tuân thủ pháp luật.",
     },
     {
         id: "education",
-        name: "Sư phạm & Đào tạo",
+        name: "Giáo dục và đào tạo",
         group: "social",
-        groupLabel: "Pháp luật, Giáo dục & Xã hội",
+        groupLabel: "Pháp luật, Giáo dục, Sức khỏe và Xã hội",
         fitFor: "Người kiên nhẫn, thích giải thích vấn đề phức tạp thành dễ hiểu và đồng hành cùng sự tiến bộ của người khác.",
         tasks: "Soạn giáo án, giảng dạy chuyên môn, thiết kế bài giảng, đánh giá năng lực và hướng dẫn học tập.",
         skills: "Truyền đạt mạch lạc, sự kiên nhẫn, khả năng quan sát người học và cập nhật phương pháp dạy.",
         environment: "Trường học các cấp, trung tâm đào tạo, bộ phận đào tạo nội bộ của tổ chức.",
-        outlook: "Bền vững cùng nhu cầu giáo dục phổ thông, đại học, ngoại ngữ, kỹ năng và đào tạo nghề."
+        outlook: "Bền vững cùng nhu cầu giáo dục phổ thông, đại học, ngoại ngữ, kỹ năng và đào tạo nghề.",
     },
     {
         id: "psych-social",
-        name: "Tâm lý học & Công tác xã hội",
+        name: "Tâm lý học và công tác xã hội",
         group: "social",
-        groupLabel: "Pháp luật, Giáo dục & Xã hội",
+        groupLabel: "Pháp luật, Giáo dục, Sức khỏe và Xã hội",
         fitFor: "Người biết lắng nghe, thấu cảm sâu sắc, quan tâm tới sức khỏe tinh thần và hỗ trợ cộng đồng.",
         tasks: "Tham vấn tâm lý, hỗ trợ phát triển cá nhân, thiết kế chương trình cộng đồng và đánh giá tác động xã hội.",
         skills: "Lắng nghe chủ động, giữ ranh giới nghề nghiệp, tư duy phân tích hành vi và sự đồng cảm.",
         environment: "Trường học, trung tâm tham vấn, tổ chức cộng đồng, bệnh viện hoặc bộ phận nhân sự.",
-        outlook: "Được quan tâm nhiều hơn khi nhu cầu chăm sóc tinh thần và hỗ trợ xã hội ngày càng rõ nét."
-    },
-
-    {
-        id: "arch-space",
-        name: "Kiến trúc & Thiết kế không gian",
-        group: "creative",
-        groupLabel: "Thiết kế, Kiến trúc & Truyền thông",
-        fitFor: "Người có tư duy không gian ba chiều, thẩm mỹ và thích kiến tạo công trình hoặc không gian sống.",
-        tasks: "Lên ý tưởng kiến trúc, thiết kế mặt bằng nội thất, dựng phối cảnh và phối hợp thi công.",
-        skills: "Tư duy không gian, thẩm mỹ, vẽ kỹ thuật, phần mềm dựng hình và phối hợp hiện trường.",
-        environment: "Công ty kiến trúc, studio nội thất, đơn vị phát triển công trình và không gian.",
-        outlook: "Gắn với đô thị hóa, cải tạo không gian sống, thương mại và công trình bền vững."
-    },
-    {
-        id: "graphic-uiux",
-        name: "Thiết kế đồ họa & UI/UX",
-        group: "creative",
-        groupLabel: "Thiết kế, Kiến trúc & Truyền thông",
-        fitFor: "Người nhạy bén với màu sắc, bố cục, giao diện số và thích tạo ra sản phẩm vừa đẹp vừa dễ dùng.",
-        tasks: "Thiết kế nhận diện hình ảnh, giao diện web/app, luồng tương tác người dùng và hệ thống thiết kế.",
-        skills: "Thẩm mỹ thị giác, thấu cảm người dùng, công cụ thiết kế và khả năng bảo vệ giải pháp.",
-        environment: "Công ty sản phẩm số, brand studio, agency thiết kế hoặc làm việc theo dự án.",
-        outlook: "Ổn định ở các sản phẩm số và thương hiệu chú trọng trải nghiệm thị giác lẫn tương tác."
-    },
-    {
-        id: "media-content",
-        name: "Truyền thông & Sản xuất nội dung",
-        group: "creative",
-        groupLabel: "Thiết kế, Kiến trúc & Truyền thông",
-        fitFor: "Người thích kể chuyện, làm video, viết bài, bắt nhịp xu hướng và kết nối thông tin với công chúng.",
-        tasks: "Lên ý tưởng chiến dịch truyền thông, viết kịch bản, quay dựng nội dung và quản lý kênh.",
-        skills: "Kể chuyện, biên tập ngôn ngữ, sản xuất nội dung đa kênh và linh hoạt xử lý tình huống.",
-        environment: "Tòa soạn số, kênh nội dung, agency truyền thông, phòng truyền thông tổ chức.",
-        outlook: "Đa dạng cơ hội nhưng cạnh tranh cao, yêu cầu rèn tư duy nội dung và kỹ năng thực chiến sớm."
+        outlook: "Được quan tâm nhiều hơn khi nhu cầu chăm sóc tinh thần và hỗ trợ xã hội ngày càng rõ nét.",
     },
     {
         id: "healthcare-bio",
-        name: "Y Dược & Khoa học sức khỏe",
+        name: "Y Dược và Khoa học sức khỏe",
         group: "social",
-        groupLabel: "Pháp luật, Giáo dục & Xã hội",
+        groupLabel: "Pháp luật, Giáo dục, Sức khỏe và Xã hội",
         fitFor: "Người chịu áp lực tốt, cực kỳ cẩn trọng, thích khoa học sự sống và muốn chăm sóc sức khỏe con người.",
         tasks: "Chẩn đoán, điều trị, dược lâm sàng, xét nghiệm hoặc chăm sóc sức khỏe theo phác đồ chuyên môn.",
         skills: "Trí nhớ và học tập cường độ cao, độ chính xác tuyệt đối, đạo đức nghề nghiệp và sự bền bỉ.",
         environment: "Bệnh viện, phòng khám, nhà thuốc, trung tâm y tế hoặc phòng nghiên cứu dược phẩm.",
-        outlook: "Nhu cầu thiết yếu và lâu dài, đòi hỏi quá trình đào tạo bài bản và gắn bó chuyên sâu."
+        outlook: "Nhu cầu thiết yếu và lâu dài, đòi hỏi quá trình đào tạo bài bản và gắn bó chuyên sâu.",
+    },
+
+    {
+        id: "arch-space",
+        name: "Kiến trúc",
+        group: "creative",
+        groupLabel: "Thiết kế, Kiến trúc và Truyền thông",
+        fitFor: "Người có tư duy không gian ba chiều, thẩm mỹ và thích kiến tạo công trình hoặc không gian sống.",
+        tasks: "Lên ý tưởng kiến trúc, thiết kế mặt bằng nội thất, dựng phối cảnh và phối hợp thi công.",
+        skills: "Tư duy không gian, thẩm mỹ, vẽ kỹ thuật, phần mềm dựng hình và phối hợp hiện trường.",
+        environment: "Công ty kiến trúc, studio nội thất, đơn vị phát triển công trình và không gian.",
+        outlook: "Gắn với đô thị hóa, cải tạo không gian sống, thương mại và công trình bền vững.",
+    },
+    {
+        id: "graphic-uiux",
+        name: "Thiết kế đồ họa",
+        group: "creative",
+        groupLabel: "Thiết kế, Kiến trúc và Truyền thông",
+        fitFor: "Người nhạy bén với màu sắc, bố cục, giao diện số và thích tạo ra sản phẩm vừa đẹp vừa dễ dùng.",
+        tasks: "Thiết kế nhận diện hình ảnh, giao diện web/app, luồng tương tác người dùng và hệ thống thiết kế.",
+        skills: "Thẩm mỹ thị giác, thấu cảm người dùng, công cụ thiết kế và khả năng bảo vệ giải pháp.",
+        environment: "Công ty sản phẩm số, brand studio, agency thiết kế hoặc làm việc theo dự án.",
+        outlook: "Ổn định ở các sản phẩm số và thương hiệu chú trọng trải nghiệm thị giác lẫn tương tác.",
+    },
+    {
+        id: "media-content",
+        name: "Truyền thông số",
+        group: "creative",
+        groupLabel: "Thiết kế, Kiến trúc và Truyền thông",
+        fitFor: "Người thích kể chuyện, làm video, viết bài, bắt nhịp xu hướng và kết nối thông tin với công chúng.",
+        tasks: "Lên ý tưởng chiến dịch truyền thông, viết kịch bản, quay dựng nội dung và quản lý kênh.",
+        skills: "Kể chuyện, biên tập ngôn ngữ, sản xuất nội dung đa kênh và linh hoạt xử lý tình huống.",
+        environment: "Tòa soạn số, kênh nội dung, agency truyền thông, phòng truyền thông tổ chức.",
+        outlook: "Đa dạng cơ hội nhưng cạnh tranh cao, yêu cầu rèn tư duy nội dung và kỹ năng thực chiến sớm.",
     }
 ];
 
-const wizardQuestions = [
-    { text: "Phân tích số liệu, thống kê và quản lý tài chính - kế toán.", group: "biz" },
-    { text: "Lập trình ứng dụng, website và xây dựng hệ thống phần mềm.", group: "tech" },
-    { text: "Tìm hiểu cơ chế máy móc, động cơ, hàng không và kỹ thuật chính xác.", group: "eng" },
-    { text: "Nghiên cứu quy định pháp luật, quyền lợi và tư vấn pháp lý.", group: "social" },
-    { text: "Thiết kế giao diện ứng dụng, website và trải nghiệm người dùng.", group: "creative" },
-    { text: "Xây dựng mô hình dữ liệu, phân tích xu hướng và ứng dụng AI.", group: "tech" },
-    { text: "Tính toán kết cấu, tự động hóa dây chuyền hoặc công nghệ bán dẫn.", group: "eng" },
-    { text: "Lập kế hoạch kinh doanh, phát triển thị trường và thương mại điện tử.", group: "biz" },
-    { text: "Giảng dạy, hướng dẫn học tập và thiết kế chương trình đào tạo.", group: "social" },
-    { text: "Thiết kế nhận diện thương hiệu, đồ họa hoặc không gian kiến trúc.", group: "creative" },
-    { text: "Bảo vệ an toàn hệ thống mạng hoặc kết nối cảm biến thiết bị thông minh.", group: "tech" },
-    { text: "Giải bài toán Toán, Vật lý ứng dụng và đánh giá rủi ro định lượng.", group: "eng" },
-    { text: "Điều phối vận tải, quản lý kho bãi và tối ưu chuỗi cung ứng.", group: "biz" },
-    { text: "Lắng nghe, tham vấn tâm lý, hỗ trợ cộng đồng hoặc chăm sóc sức khỏe.", group: "social" },
-    { text: "Lên ý tưởng chiến dịch truyền thông, viết nội dung và sản xuất hình ảnh.", group: "creative" },
-    { text: "Tối ưu hiệu năng hệ thống và phối hợp phát triển sản phẩm số.", group: "tech" },
-    { text: "Kiểm tra tiêu chuẩn kỹ thuật, độ an toàn và quy trình vận hành thực tế.", group: "eng" },
-    { text: "Quản trị ngân hàng, đầu tư, ngân sách và tối ưu hiệu quả kinh doanh.", group: "biz" },
-    { text: "Làm việc trong môi trường đề cao chuẩn mực pháp lý, giáo dục hoặc xã hội.", group: "social" },
-    { text: "Sáng tạo bố cục, màu sắc, câu chuyện và dấu ấn thẩm mỹ cho sản phẩm.", group: "creative" }
-];
+const groupMeta = {
+    tech: {
+        title: "Công nghệ và Dữ liệu",
+        summary: "Thiên về xây dựng hệ thống số, xử lý dữ liệu và giải pháp kỹ thuật gắn với phần mềm/thiết bị."
+    },
+    eng: {
+        title: "Kỹ thuật, Hàng không và Khoa học ứng dụng",
+        summary: "Thiên về nền tảng Toán Lý, cơ chế vật lý, kỹ thuật chuyên sâu, hàng không và phân tích định lượng."
+    },
+    biz: {
+        title: "Kinh tế, Tài chính và Vận hành",
+        summary: "Thiên về dòng tiền, thị trường, kinh doanh, chuỗi cung ứng và tối ưu hiệu quả vận hành."
+    },
+    social: {
+        title: "Pháp luật, Giáo dục, Sức khỏe và Xã hội",
+        summary: "Thiên về quy chuẩn pháp lý, đào tạo, con người, cộng đồng và chăm sóc sức khỏe."
+    },
+    creative: {
+        title: "Thiết kế, Kiến trúc và Truyền thông",
+        summary: "Thiên về không gian, thẩm mỹ, giao diện, kể chuyện và truyền tải thông điệp tới người xem."
+    }
+};
 
-const interestLevels = [
-    { label: "Rất Thích", weight: 3 },
-    { label: "Thích", weight: 2 },
-    { label: "Bình Thường", weight: 1 },
-    { label: "Không Thích", weight: 0 }
+function switchTab(tabId, btnElement) {
+    document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+    document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+
+    document.getElementById(`tab-${tabId}`).classList.add('active');
+    if (btnElement) btnElement.classList.add('active');
+}
+
+const wizardQuestions10 = [
+    {
+        q: "1. Khi nhận một chiếc hộp hay món đồ mới mua về, phản xạ đầu tiên của bạn thường là gì?",
+        options: [
+            { group: "tech", text: "Mở thử các tính năng thông minh và tìm cách cài đặt cho chạy mượt nhất." },
+            { group: "eng", text: "Quan sát cách các chi tiết khớp nối với nhau và xem nó vận hành ra sao." },
+            { group: "biz", text: "Tính xem mức giá bỏ ra có đáng giá và dùng được lâu dài hay không." },
+            { group: "social", text: "Đọc kỹ tờ hướng dẫn và lưu ý an toàn trước khi cho người khác dùng." },
+            { group: "creative", text: "Ngắm kiểu dáng, màu sắc và nghĩ xem đặt ở góc nào cho hài hòa." }
+        ]
+    },
+    {
+        q: "2. Trong một buổi đi chơi xa cùng nhóm bạn, bạn hay tự nhiên đảm nhận việc gì?",
+        options: [
+            { group: "biz", text: "Giữ quỹ chung, cân đối chi tiêu và sắp xếp lịch trình cho kịp giờ." },
+            { group: "social", text: "Hỏi han xem mọi người có mệt hay thiếu gì không để hỗ trợ kịp thời." },
+            { group: "creative", text: "Tìm góc đẹp, canh ánh sáng để chụp ảnh và lưu giữ kỷ niệm cho cả nhóm." },
+            { group: "tech", text: "Tra bản đồ, tìm đường đi tối ưu và lưu sẵn thông tin cần thiết trên điện thoại." },
+            { group: "eng", text: "Kiểm tra đồ đạc, xe cộ và chuẩn bị phương án dự phòng nếu thời tiết đổi." }
+        ]
+    },
+    {
+        q: "3. Khi cả nhóm đang tranh luận mà chưa thống nhất được, bạn thường làm gì?",
+        options: [
+            { group: "social", text: "Nhắc lại nguyên tắc chung đã thống nhất từ đầu để mọi người xét công bằng." },
+            { group: "tech", text: "Chia nhỏ vấn đề thành từng phần rõ ràng rồi gỡ lần lượt từng nút thắt." },
+            { group: "biz", text: "Hỏi xem phương án nào đem lại kết quả thực tế và khả thi nhất lúc này." },
+            { group: "creative", text: "Gợi ý một cách tiếp cận mới mẻ hơn thay vì lặp lại hai hướng cũ." },
+            { group: "eng", text: "Đưa ra các số liệu hoặc dẫn chứng cụ thể để kiểm tra xem bên nào hợp lý hơn." }
+        ]
+    },
+    {
+        q: "4. Nếu có một buổi chiều rảnh hoàn toàn và không bị ai làm phiền, bạn dễ bị cuốn vào việc nào nhất?",
+        options: [
+            { group: "creative", text: "Sắp xếp lại góc phòng, phối đồ hoặc chỉnh sửa một đoạn video/hình ảnh." },
+            { group: "eng", text: "Lắp ráp, sửa chữa một món đồ hoặc tìm hiểu vì sao một hiện tượng lại xảy ra." },
+            { group: "tech", text: "Mày mò một ứng dụng mới hoặc tìm mẹo làm gọn những thao tác lặp đi lặp lại." },
+            { group: "social", text: "Trò chuyện sâu với một người bạn hoặc đọc những câu chuyện về đời sống con người." },
+            { group: "biz", text: "Lên danh sách mục tiêu tháng tới và tính toán kế hoạch tiết kiệm, chi tiêu." }
+        ]
+    },
+    {
+        q: "5. Khi xem một bộ phim hoặc một sự kiện lớn, chi tiết nào dễ khiến bạn chú ý hơn cả?",
+        options: [
+            { group: "creative", text: "Bối cảnh, màu sắc khung hình và cách câu chuyện chạm tới cảm xúc." },
+            { group: "biz", text: "Cách ban tổ chức thu hút khán giả và vận hành mọi thứ trơn tru." },
+            { group: "eng", text: "Độ chân thực của các chi tiết vật lý, chuyển động và bối cảnh thực tế." },
+            { group: "tech", text: "Cách các hiệu ứng, hệ thống điều phối phía sau hoạt động nhịp nhàng." },
+            { group: "social", text: "Cách các nhân vật ứng xử với nhau và thông điệp dành cho cộng đồng." }
+        ]
+    },
+    {
+        q: "6. Điều gì dễ làm bạn cảm thấy khó chịu nhất khi làm việc chung với người khác?",
+        options: [
+            { group: "eng", text: "Làm việc ước chừng, thiếu kiểm chứng và bỏ qua những sai số nhỏ." },
+            { group: "social", text: "Thiếu tôn trọng quy tắc chung hoặc không lắng nghe ý kiến của người khác." },
+            { group: "creative", text: "Bắt buộc phải làm y hệt khuôn mẫu cũ mà không được thử nét riêng." },
+            { group: "biz", text: "Bàn bạc kéo dài nhưng không chốt được mục tiêu hay hiệu quả rõ ràng." },
+            { group: "tech", text: "Quy trình rườm rà, thủ công trong khi hoàn toàn có thể làm gọn hơn." }
+        ]
+    },
+    {
+        q: "7. Khi chuẩn bị giải thích một ý tưởng mới cho người khác hiểu, bạn hay bắt đầu từ đâu?",
+        options: [
+            { group: "social", text: "Lấy ví dụ gần gũi với đời sống để người nghe thấy dễ đồng cảm và dễ hiểu." },
+            { group: "tech", text: "Vẽ sơ đồ các bước đi từ đầu vào đến kết quả cuối cùng thật mạch lạc." },
+            { group: "biz", text: "Nêu thẳng lợi ích đạt được và lý do vì sao nên thực hiện ngay." },
+            { group: "eng", text: "Giải thích nguyên lý cốt lõi và những điều kiện cần để ý tưởng vận hành được." },
+            { group: "creative", text: "Cho xem hình ảnh minh họa hoặc phác thảo trực quan để người nghe hình dung." }
+        ]
+    },
+    {
+        q: "8. Nếu được giao tổ chức một gian hàng nhỏ ở hội chợ trường, bạn muốn phụ trách khâu nào?",
+        options: [
+            { group: "biz", text: "Tính giá bán, nhập hàng vừa đủ và mời gọi khách ghé qua ủng hộ." },
+            { group: "creative", text: "Trang trí bảng hiệu, bày biện gian hàng sao cho bắt mắt từ xa." },
+            { group: "tech", text: "Làm bảng ghi nhận đơn hàng nhanh và theo dõi món nào bán chạy nhất." },
+            { group: "eng", text: "Dựng khung gian hàng chắc chắn, đi dây điện và sắp xếp đồ đạc an toàn." },
+            { group: "social", text: "Đón tiếp khách, tư vấn tận tình và xử lý êm đẹp nếu có sự cố phát sinh." }
+        ]
+    },
+    {
+        q: "9. Khi đứng trước một lựa chọn quan trọng, bạn thường tin vào điều gì nhiều hơn?",
+        options: [
+            { group: "eng", text: "Những bằng chứng đã được kiểm nghiệm rõ ràng và ít rủi ro bất ngờ." },
+            { group: "biz", text: "Sự cân đối giữa công sức bỏ ra và cơ hội mở rộng về sau." },
+            { group: "creative", text: "Cảm giác hài hòa và sự hứng khởi khi mình được tự do thể hiện." },
+            { group: "social", text: "Sự đúng đắn về nguyên tắc và tác động tích cực tới những người xung quanh." },
+            { group: "tech", text: "Tính hợp lý của cả hệ thống và khả năng nâng cấp được trong tương lai." }
+        ]
+    },
+    {
+        q: "10. Sau khi hoàn thành một việc tốn nhiều công sức, cảm giác nào khiến bạn vui nhất?",
+        options: [
+            { group: "tech", text: "Mọi thứ tự vận hành trơn tru mà không cần phải canh sửa liên tục." },
+            { group: "social", text: "Thấy người khác nhận được giá trị thiết thực và yên tâm hơn nhờ mình." },
+            { group: "eng", text: "Mọi thông số và chi tiết khớp chính xác như tính toán ban đầu." },
+            { group: "creative", text: "Nhìn thành quả có nét thẩm mỹ riêng và không bị trộn lẫn với số đông." },
+            { group: "biz", text: "Kết quả vượt mục tiêu đề ra và tối ưu được nguồn lực ban đầu." }
+        ]
+    }
 ];
 
 let currentQIndex = 0;
-const userAnswers = new Array(wizardQuestions.length).fill(null); // lưu chỉ số mức (0..3)
+const userAnswers = new Array(wizardQuestions10.length).fill(null);
 
 function renderCurrentQuestion() {
-    const qObj = wizardQuestions[currentQIndex];
-    const total = wizardQuestions.length;
+    const qObj = wizardQuestions10[currentQIndex];
+    const total = wizardQuestions10.length;
     const box = document.getElementById("single-question-box");
     const progressText = document.getElementById("quiz-progress-text");
     const progressBar = document.getElementById("quiz-progress-bar");
     const prevBtn = document.getElementById("btn-prev-q");
     const nextBtn = document.getElementById("btn-next-q");
+
+    if (!box) return;
 
     progressText.textContent = `${currentQIndex + 1} / ${total}`;
     progressBar.style.width = `${((currentQIndex + 1) / total) * 100}%`;
@@ -230,16 +336,17 @@ function renderCurrentQuestion() {
     nextBtn.textContent = currentQIndex === total - 1 ? "Xem kết quả" : "Tiếp theo";
 
     const selectedIdx = userAnswers[currentQIndex];
+    const optionLetters = ["A", "B", "C", "D", "E"];
 
     box.innerHTML = `
-        <h3 class="single-q-title">${currentQIndex + 1}. ${qObj.text}</h3>
+        <h3 class="single-q-title">${qObj.q}</h3>
         <div class="choice-list">
-            ${interestLevels.map((lvl, idx) => {
+            ${qObj.options.map((opt, idx) => {
                 const isChecked = selectedIdx === idx;
                 return `
                     <label class="choice-item ${isChecked ? "selected" : ""}" onclick="selectChoice(${idx})">
                         <input type="radio" name="wizard_choice" value="${idx}" ${isChecked ? "checked" : ""}>
-                        <span>${lvl.label}</span>
+                        <span><strong>${optionLetters[idx]}.</strong> ${opt.text}</span>
                     </label>
                 `;
             }).join("")}
@@ -247,8 +354,8 @@ function renderCurrentQuestion() {
     `;
 }
 
-function selectChoice(levelIdx) {
-    userAnswers[currentQIndex] = levelIdx;
+function selectChoice(optionIdx) {
+    userAnswers[currentQIndex] = optionIdx;
     renderCurrentQuestion();
 }
 
@@ -261,11 +368,11 @@ function prevQuestion() {
 
 function nextQuestion() {
     if (userAnswers[currentQIndex] === null) {
-        alert("Bạn hãy chọn một mức độ trước khi sang câu tiếp theo nhé.");
+        alert("Bạn hãy chọn một phương án trước khi sang câu tiếp theo nhé.");
         return;
     }
 
-    if (currentQIndex < wizardQuestions.length - 1) {
+    if (currentQIndex < wizardQuestions10.length - 1) {
         currentQIndex++;
         renderCurrentQuestion();
     } else {
@@ -275,17 +382,16 @@ function nextQuestion() {
 
 function showWizardResult() {
     const scores = { tech: 0, eng: 0, biz: 0, social: 0, creative: 0 };
-    const maxPossiblePerGroup = {};
 
-    Object.keys(scores).forEach(k => { maxPossiblePerGroup[k] = 0; });
-
-    wizardQuestions.forEach((qObj, idx) => {
-        maxPossiblePerGroup[qObj.group] += 3;
-        const chosenLevelIdx = userAnswers[idx];
-        if (chosenLevelIdx !== null) {
-            scores[qObj.group] += interestLevels[chosenLevelIdx].weight;
+    wizardQuestions10.forEach((qObj, idx) => {
+        const chosenIdx = userAnswers[idx];
+        if (chosenIdx !== null && qObj.options[chosenIdx]) {
+            const grp = qObj.options[chosenIdx].group;
+            scores[grp] += 1;
         }
     });
+
+    const totalQuestions = wizardQuestions10.length;
 
     const rankedGroups = Object.entries(scores)
         .filter(([, val]) => val > 0)
@@ -295,12 +401,11 @@ function showWizardResult() {
     const secondGroup = rankedGroups[1] ? rankedGroups[1][0] : null;
 
     const scorePillsHtml = rankedGroups.map(([key, val]) => {
-        const maxG = maxPossiblePerGroup[key] || 1;
-        const pct = Math.round((val / maxG) * 100);
+        const pct = Math.round((val / totalQuestions) * 100);
         return `
             <div class="score-pill">
                 <div><strong>${groupMeta[key].title}</strong></div>
-                <div>${val}/${maxG} điểm (${pct}%)</div>
+                <div>${val}/${totalQuestions} câu (${pct}%)</div>
             </div>
         `;
     }).join("");
@@ -310,22 +415,31 @@ function showWizardResult() {
         ? careersData.filter(c => c.group === secondGroup).slice(0, 2)
         : [];
 
+    const recommendedList = [...primaryCareers, ...secondaryCareers];
+
     const orientCardsHtml = [
         ...primaryCareers.map(c => `
             <div class="orient-card">
-                <h4>${c.name} <span class="badge">Ưu tiên chính</span></h4>
-                <p><strong>Phù hợp vì:</strong> ${c.fitFor}</p>
-                <p><strong>Năng lực cốt lõi:</strong> ${c.skills}</p>
-            </div>
+            <h4>${c.name} <span class="badge">Phù hợp</span></h4>
+            <p><strong>Phù hợp vì:</strong> ${c.fitFor}</p>
+            <p><strong>Năng lực cốt lõi:</strong> ${c.skills}</p>
+        </div>
         `),
+    
         ...secondaryCareers.map(c => `
-            <div class="orient-card">
-                <h4>${c.name} <span class="badge badge-red">Hướng bổ trợ</span></h4>
-                <p><strong>Phù hợp vì:</strong> ${c.fitFor}</p>
-                <p><strong>Năng lực cốt lõi:</strong> ${c.skills}</p>
-            </div>
+        <div class="orient-card">
+            <h4>${c.name} <span class="badge badge-denim">Đáng cân nhắc</span></h4>
+            <p><strong>Phù hợp vì:</strong> ${c.fitFor}</p>
+            <p><strong>Năng lực cốt lõi:</strong> ${c.skills}</p>
+        </div>
         `)
     ].join("");
+
+    const uniRecommendHtml = recommendedList.map(c => `
+        <div class="uni-block">
+            <div><strong>${c.name}:</strong> ${c.vnUnis}</div>
+        </div>
+    `).join("");
 
     const resultBox = document.getElementById("quiz-result");
     resultBox.innerHTML = `
@@ -334,8 +448,9 @@ function showWizardResult() {
 
         <div class="score-bar-list">${scorePillsHtml}</div>
 
-        <h4 style="color: #991b1b; margin-top: 14px;">Định hướng ngành nghề đề xuất để bạn phân tích tiếp:</h4>
+       <h4 class="orient-section-title">Định hướng ngành nghề đề xuất để bạn xem xét tiếp:</h4>
         ${orientCardsHtml}
+
         <div style="margin-top: 18px;">
             <button type="button" class="btn-secondary" onclick="restartWizard()">Làm lại từ câu 1</button>
         </div>
@@ -349,39 +464,6 @@ function restartWizard() {
     userAnswers.fill(null);
     document.getElementById("quiz-result").classList.add("hidden");
     renderCurrentQuestion();
-}
-
-renderCurrentQuestion();
-
-const groupMeta = {
-    tech: {
-        title: "Công nghệ & Dữ liệu",
-        summary: "Thiên về xây dựng hệ thống số, xử lý dữ liệu và giải pháp kỹ thuật gắn với phần mềm/thiết bị."
-    },
-    eng: {
-        title: "Kỹ thuật, Hàng không & Khoa học ứng dụng",
-        summary: "Thiên về nền tảng Toán Lý, cơ chế vật lý, kỹ thuật chuyên sâu, hàng không và phân tích định lượng."
-    },
-    biz: {
-        title: "Kinh tế, Tài chính & Vận hành",
-        summary: "Thiên về dòng tiền, thị trường, kinh doanh, chuỗi cung ứng và tối ưu hiệu quả vận hành."
-    },
-    social: {
-        title: "Pháp luật, Giáo dục, Sức khỏe & Xã hội",
-        summary: "Thiên về quy chuẩn pháp lý, đào tạo, con người, cộng đồng và chăm sóc sức khỏe."
-    },
-    creative: {
-        title: "Thiết kế, Kiến trúc & Truyền thông",
-        summary: "Thiên về không gian, thẩm mỹ, giao diện, kể chuyện và truyền tải thông điệp tới người xem."
-    }
-};
-
-function switchTab(tabId, btnElement) {
-    document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
-    document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
-
-    document.getElementById(`tab-${tabId}`).classList.add('active');
-    if (btnElement) btnElement.classList.add('active');
 }
 
 function initCompareSelects() {
@@ -458,7 +540,7 @@ function compareCareers() {
                     <td>${c2.environment}</td>
                 </tr>
                 <tr>
-                    <td><strong>Triển vọng & Thị trường</strong></td>
+                    <td><strong>Triển vọng và thị trường</strong></td>
                     <td>${c1.outlook}</td>
                     <td>${c2.outlook}</td>
                 </tr>
@@ -468,5 +550,574 @@ function compareCareers() {
     compareResult.classList.remove('hidden');
 }
 
+// 4. GỢI Ý TRƯỜNG ĐẠI HỌC VIỆT NAM
+const vnRegionLabels = {
+    bac: "Miền Bắc",
+    trung: "Miền Trung",
+    nam: "Miền Nam"
+};
+
+const vnUniCatalog = {
+    "software-sys": {
+        bac: [
+            { name: "ĐH Công nghệ - ĐHQGHN", loc: "Hà Nội" },
+            { name: "ĐH Bách khoa Hà Nội", loc: "Hà Nội" },
+            { name: "Học viện Công nghệ Bưu chính Viễn thông", loc: "Hà Nội" },
+            { name: "ĐH Công nghệ Thông tin và Truyền thông - ĐH Thái Nguyên", loc: "Thái Nguyên" },
+            { name: "ĐH Hàng hải Việt Nam", loc: "Hải Phòng" }
+        ],
+        trung: [
+            { name: "ĐH Vinh", loc: "Nghệ An" },
+            { name: "ĐH Khoa học - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Công nghệ Thông tin và Truyền thông Việt - Hàn", loc: "Đà Nẵng" },
+            { name: "ĐH Quy Nhơn", loc: "Bình Định" }
+        ],
+        nam: [
+            { name: "ĐH Công nghệ Thông tin - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Bách khoa - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Sư phạm Kỹ thuật TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Thủ Dầu Một", loc: "Bình Dương" },
+            { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
+        ]
+    },
+    "ai-data": {
+        bac: [
+            { name: "ĐH Công nghệ - ĐHQGHN", loc: "Hà Nội" },
+            { name: "ĐH Bách khoa Hà Nội", loc: "Hà Nội" },
+            { name: "ĐH Kinh tế Quốc dân", loc: "Hà Nội" },
+            { name: "ĐH Công nghệ Thông tin và Truyền thông - ĐH Thái Nguyên", loc: "Thái Nguyên" }
+        ],
+        trung: [
+            { name: "ĐH Khoa học - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Công nghệ Thông tin và Truyền thông Việt - Hàn", loc: "Đà Nẵng" }
+        ],
+        nam: [
+            { name: "ĐH Khoa học Tự nhiên - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Công nghệ Thông tin - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Kinh tế TP.HCM (UEH)", loc: "TP.HCM & Vĩnh Long" },
+            { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
+        ]
+    },
+    "sec-iot": {
+        bac: [
+            { name: "Học viện Kỹ thuật Mật mã", loc: "Hà Nội" },
+            { name: "ĐH Bách khoa Hà Nội", loc: "Hà Nội" },
+            { name: "Học viện Công nghệ Bưu chính Viễn thông", loc: "Hà Nội" }
+        ],
+        trung: [
+            { name: "ĐH Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Công nghệ Thông tin và Truyền thông Việt - Hàn", loc: "Đà Nẵng" }
+        ],
+        nam: [
+            { name: "ĐH Công nghệ Thông tin - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Sư phạm Kỹ thuật TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
+        ]
+    },
+    "aerospace": {
+        bac: [
+            { name: "ĐH Công nghệ - ĐHQGHN", loc: "Hà Nội" },
+            { name: "ĐH Bách khoa Hà Nội", loc: "Hà Nội" }
+        ],
+        trung: [
+            { name: "ĐH Bách khoa - ĐH Đà Nẵng (cơ khí - động lực liên quan)", loc: "Đà Nẵng" }
+        ],
+        nam: [
+            { name: "ĐH Bách khoa - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Học viện Hàng không Việt Nam", loc: "TP.HCM" }
+        ]
+    },
+    "mech-auto-semi": {
+        bac: [
+            { name: "ĐH Bách khoa Hà Nội", loc: "Hà Nội" },
+            { name: "ĐH Công nghiệp Hà Nội", loc: "Hà Nội" },
+            { name: "ĐH Kỹ thuật Công nghiệp - ĐH Thái Nguyên", loc: "Thái Nguyên" },
+            { name: "ĐH Sao Đỏ", loc: "Hải Dương" }
+        ],
+        trung: [
+            { name: "ĐH Vinh", loc: "Nghệ An" },
+            { name: "ĐH Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Sư phạm Kỹ thuật - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Nha Trang", loc: "Khánh Hòa" }
+        ],
+        nam: [
+            { name: "ĐH Bách khoa - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Sư phạm Kỹ thuật TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Công nghiệp TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
+        ]
+    },
+    "math-phys-quant": {
+        bac: [
+            { name: "ĐH Khoa học Tự nhiên - ĐHQGHN", loc: "Hà Nội" },
+            { name: "ĐH Bách khoa Hà Nội", loc: "Hà Nội" },
+            { name: "ĐH Sư phạm Hà Nội", loc: "Hà Nội" }
+        ],
+        trung: [
+            { name: "ĐH Khoa học - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Quy Nhơn", loc: "Bình Định" }
+        ],
+        nam: [
+            { name: "ĐH Khoa học Tự nhiên - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Kinh tế TP.HCM (UEH)", loc: "TP.HCM" },
+            { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
+        ]
+    },
+    "fin-bank-acc": {
+        bac: [
+            { name: "ĐH Kinh tế Quốc dân", loc: "Hà Nội" },
+            { name: "ĐH Ngoại thương", loc: "Hà Nội & Quảng Ninh" },
+            { name: "Học viện Tài chính", loc: "Hà Nội" },
+            { name: "Học viện Ngân hàng", loc: "Hà Nội & Bắc Ninh" },
+            { name: "ĐH Kinh tế và Quản trị Kinh doanh - ĐH Thái Nguyên", loc: "Thái Nguyên" }
+        ],
+        trung: [
+            { name: "ĐH Kinh tế - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Kinh tế - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Quy Nhơn", loc: "Bình Định" },
+            { name: "ĐH Đà Lạt", loc: "Lâm Đồng" }
+        ],
+        nam: [
+            { name: "ĐH Kinh tế TP.HCM (UEH)", loc: "TP.HCM & Vĩnh Long" },
+            { name: "ĐH Tài chính - Marketing", loc: "TP.HCM" },
+            { name: "ĐH Ngân hàng TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Cần Thơ", loc: "Cần Thơ" },
+            { name: "ĐH Trà Vinh", loc: "Trà Vinh" }
+        ]
+    },
+    "biz-mkt-ecom": {
+        bac: [
+            { name: "ĐH Kinh tế Quốc dân", loc: "Hà Nội" },
+            { name: "ĐH Thương mại", loc: "Hà Nội" },
+            { name: "ĐH Ngoại thương", loc: "Hà Nội" },
+            { name: "ĐH Kinh tế - ĐHQGHN", loc: "Hà Nội" }
+        ],
+        trung: [
+            { name: "ĐH Kinh tế - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Kinh tế - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Nha Trang", loc: "Khánh Hòa" }
+        ],
+        nam: [
+            { name: "ĐH Kinh tế TP.HCM (UEH)", loc: "TP.HCM" },
+            { name: "ĐH Tài chính - Marketing", loc: "TP.HCM" },
+            { name: "ĐH Mở TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
+        ]
+    },
+    "logistics-scm": {
+        bac: [
+            { name: "ĐH Hàng hải Việt Nam", loc: "Hải Phòng" },
+            { name: "ĐH Kinh tế Quốc dân", loc: "Hà Nội" },
+            { name: "ĐH Ngoại thương", loc: "Hà Nội" },
+            { name: "ĐH Giao thông Vận tải", loc: "Hà Nội" }
+        ],
+        trung: [
+            { name: "ĐH Kinh tế - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" }
+        ],
+        nam: [
+            { name: "ĐH Giao thông Vận tải TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Kinh tế TP.HCM (UEH)", loc: "TP.HCM" },
+            { name: "ĐH Bách khoa - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Quốc tế - ĐHQG TP.HCM", loc: "TP.HCM" }
+        ]
+    },
+    "law": {
+        bac: [
+            { name: "ĐH Luật Hà Nội", loc: "Hà Nội" },
+            { name: "Trường ĐH Luật - ĐHQGHN", loc: "Hà Nội" },
+            { name: "Học viện Tòa án", loc: "Hà Nội" }
+        ],
+        trung: [
+            { name: "ĐH Vinh", loc: "Nghệ An" },
+            { name: "ĐH Luật - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Kinh tế - ĐH Đà Nẵng", loc: "Đà Nẵng" }
+        ],
+        nam: [
+            { name: "ĐH Luật TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Kinh tế - Luật - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
+        ]
+    },
+    "education": {
+        bac: [
+            { name: "ĐH Sư phạm Hà Nội", loc: "Hà Nội" },
+            { name: "ĐH Giáo dục - ĐHQGHN", loc: "Hà Nội" },
+            { name: "ĐH Sư phạm - ĐH Thái Nguyên", loc: "Thái Nguyên" },
+            { name: "ĐH Sư phạm Hà Nội 2", loc: "Vĩnh Phúc" }
+        ],
+        trung: [
+            { name: "ĐH Vinh", loc: "Nghệ An" },
+            { name: "ĐH Sư phạm - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Sư phạm - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Quy Nhơn", loc: "Bình Định" },
+            { name: "ĐH Tây Nguyên", loc: "Đắk Lắk" }
+        ],
+        nam: [
+            { name: "ĐH Sư phạm TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Sài Gòn", loc: "TP.HCM" },
+            { name: "ĐH Cần Thơ", loc: "Cần Thơ" },
+            { name: "ĐH Đồng Tháp", loc: "Đồng Tháp" },
+            { name: "ĐH An Giang - ĐHQG TP.HCM", loc: "An Giang" }
+        ]
+    },
+    "psych-social": {
+        bac: [
+            { name: "ĐH Khoa học Xã hội và Nhân văn - ĐHQGHN", loc: "Hà Nội" },
+            { name: "ĐH Sư phạm Hà Nội", loc: "Hà Nội" },
+            { name: "Học viện Thanh thiếu niên Việt Nam", loc: "Hà Nội" }
+        ],
+        trung: [
+            { name: "ĐH Khoa học - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Sư phạm - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Đà Lạt", loc: "Lâm Đồng" }
+        ],
+        nam: [
+            { name: "ĐH Khoa học Xã hội và Nhân văn - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Sư phạm TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Mở TP.HCM", loc: "TP.HCM" }
+        ]
+    },
+    "healthcare-bio": {
+        bac: [
+            { name: "ĐH Y Hà Nội", loc: "Hà Nội" },
+            { name: "ĐH Dược Hà Nội", loc: "Hà Nội" },
+            { name: "ĐH Y - Dược - ĐH Thái Nguyên", loc: "Thái Nguyên" },
+            { name: "ĐH Y Dược Hải Phòng", loc: "Hải Phòng" },
+            { name: "ĐH Y Dược Thái Bình", loc: "Thái Bình" }
+        ],
+        trung: [
+            { name: "ĐH Y khoa Vinh", loc: "Nghệ An" },
+            { name: "ĐH Y - Dược - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Kỹ thuật Y - Dược Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Tây Nguyên", loc: "Đắk Lắk" }
+        ],
+        nam: [
+            { name: "ĐH Y Dược TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Y khoa Phạm Ngọc Thạch", loc: "TP.HCM" },
+            { name: "Trường ĐH Khoa học Sức khỏe - ĐHQG TP.HCM", loc: "TP.HCM & Bình Dương" },
+            { name: "ĐH Y Dược Cần Thơ", loc: "Cần Thơ" }
+        ]
+    },
+    "arch-space": {
+        bac: [
+            { name: "ĐH Kiến trúc Hà Nội", loc: "Hà Nội" },
+            { name: "ĐH Xây dựng Hà Nội", loc: "Hà Nội" }
+        ],
+        trung: [
+            { name: "ĐH Khoa học - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "ĐH Kiến trúc Đà Nẵng", loc: "Đà Nẵng" }
+        ],
+        nam: [
+            { name: "ĐH Kiến trúc TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Bách khoa - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Tôn Đức Thắng", loc: "TP.HCM" }
+        ]
+    },
+    "graphic-uiux": {
+        bac: [
+            { name: "ĐH Mỹ thuật Công nghiệp", loc: "Hà Nội" },
+            { name: "ĐH Kiến trúc Hà Nội", loc: "Hà Nội" },
+            { name: "ĐH FPT", loc: "Hà Nội" }
+        ],
+        trung: [
+            { name: "ĐH Nghệ thuật - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Kiến trúc Đà Nẵng", loc: "Đà Nẵng" }
+        ],
+        nam: [
+            { name: "ĐH Kiến trúc TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Mỹ thuật TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Văn Lang", loc: "TP.HCM" },
+            { name: "ĐH FPT", loc: "TP.HCM & Cần Thơ" }
+        ]
+    },
+    "media-content": {
+        bac: [
+            { name: "Học viện Báo chí và Tuyên truyền", loc: "Hà Nội" },
+            { name: "ĐH Khoa học Xã hội và Nhân văn - ĐHQGHN", loc: "Hà Nội" }
+        ],
+        trung: [
+            { name: "ĐH Khoa học - ĐH Huế", loc: "Huế" },
+            { name: "ĐH Duy Tân", loc: "Đà Nẵng" }
+        ],
+        nam: [
+            { name: "ĐH Khoa học Xã hội và Nhân văn - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "ĐH Văn Lang", loc: "TP.HCM" },
+            { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
+        ]
+    }
+};
+
+function initUniversities() {
+    const select = document.getElementById("uni-career-filter");
+    if (!select) return;
+
+    select.innerHTML = `<option value="all">Tất cả ngành nghề (16 ngành)</option>` +
+        careersData.map(c => `<option value="${c.id}">${c.name}</option>`).join("");
+
+    renderUniversities();
+}
+
+function renderUniversities() {
+    const careerId = document.getElementById("uni-career-filter")?.value || "all";
+    const regionFilter = document.getElementById("uni-region-filter")?.value || "all";
+    const listEl = document.getElementById("university-list");
+    if (!listEl) return;
+
+    const targetCareers = careerId === "all"
+        ? careersData
+        : careersData.filter(c => c.id === careerId);
+
+    const regionsToShow = regionFilter === "all"
+        ? ["bac", "trung", "nam"]
+        : [regionFilter];
+
+    const rows = [];
+
+    regionsToShow.forEach(reg => {
+        targetCareers.forEach(career => {
+            const catalog = vnUniCatalog[career.id] || {};
+            const schools = catalog[reg] || [];
+            schools.forEach(school => {
+                rows.push({
+                    schoolName: school.name,
+                    location: school.loc,
+                    region: reg,
+                    regionText: vnRegionLabels[reg],
+                    careerName: career.name
+                });
+            });
+        });
+    });
+
+    if (rows.length === 0) {
+        listEl.innerHTML = `<p class="subtitle">Chưa có dữ liệu trường phù hợp với bộ lọc hiện tại.</p>`;
+        return;
+    }
+
+    listEl.innerHTML = rows.map(item => {
+        const badgeClass = item.region === "nam"
+            ? "badge badge-denim"
+            : item.region === "trung"
+                ? "badge badge-cream"
+                : "badge";
+
+        return `
+            <div class="uni-row-card region-${item.region}">
+                <div class="uni-row-main">
+                    <h3>${item.schoolName}</h3>
+                    <div class="uni-row-loc">Vị trí: ${item.location}</div>
+                </div>
+                <div class="uni-row-meta">
+                    <span class="${badgeClass}">${item.regionText}</span>
+                    <span class="uni-major-sub">${item.careerName}</span>
+                </div>
+            </div>
+        `;
+    }).join("");
+}
+
+// 5. CHAT CÙNG AI THÔNG MINH
+let aiChatInitialized = false;
+
+function openAiChat() {
+    const panel = document.getElementById("ai-chat-panel");
+    const msgBox = document.getElementById("ai-chat-messages");
+    if (!panel || !msgBox) return;
+
+    panel.classList.remove("hidden");
+
+    if (!aiChatInitialized) {
+        appendChatMsg(
+            "bot",
+            "Chào bạn! Mình đã kết nối dữ liệu của các ngành nghề, danh sách trường đại học từ Bắc vào Nam và kết quả trắc nghiệm của bạn. Bạn cứ hỏi tự nhiên đặt các câu hỏi nhé!"
+        );
+        aiChatInitialized = true;
+    }
+
+    panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    document.getElementById("ai-chat-input")?.focus();
+}
+
+function closeAiChat() {
+    document.getElementById("ai-chat-panel")?.classList.add("hidden");
+}
+
+function appendChatMsg(role, text) {
+    const msgBox = document.getElementById("ai-chat-messages");
+    if (!msgBox) return;
+
+    const div = document.createElement("div");
+    div.className = `chat-msg ${role}`;
+    div.style.whiteSpace = "pre-line";
+    div.textContent = text;
+    msgBox.appendChild(div);
+    msgBox.scrollTop = msgBox.scrollHeight;
+}
+
+function sendQuickAiPrompt(promptText) {
+    openAiChat();
+    appendChatMsg("user", promptText);
+    const reply = buildAiCareerReply(promptText);
+    setTimeout(() => appendChatMsg("bot", reply), 180);
+}
+
+function handleAiChatSubmit(event) {
+    event.preventDefault();
+    const input = document.getElementById("ai-chat-input");
+    if (!input) return;
+
+    const text = input.value.trim();
+    if (!text) return;
+
+    appendChatMsg("user", text);
+    input.value = "";
+    const reply = buildAiCareerReply(text);
+    setTimeout(() => appendChatMsg("bot", reply), 180);
+}
+
+function normalizeText(str) {
+    return str
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/đ/g, "d");
+}
+
+// Từ khóa nhận diện từng ngành trong 16 ngành
+const careerKeywordsMap = [
+    { id: "software-sys", keys: ["phan mem", "lap trinh", "code", "it", "he thong", "web", "app"] },
+    { id: "ai-data", keys: ["ai", "tri tue nhan tao", "du lieu", "data", "thong ke", "may hoc"] },
+    { id: "sec-iot", keys: ["an toan thong tin", "bao mat", "mang", "iot", "hacker", "nhung"] },
+    { id: "aerospace", keys: ["hang khong", "may bay", "tau bay", "khi dong"] },
+    { id: "mech-auto-semi", keys: ["co khi", "tu dong hoa", "ban dan", "vi mach", "che tao", "may moc", "o to"] },
+    { id: "math-phys-quant", keys: ["toan", "vat ly", "dinh luong", "mo hinh hoa"] },
+    { id: "fin-bank-acc", keys: ["tai chinh", "ngan hang", "ke toan", "kiem toan", "dong tien", "dau tu"] },
+    { id: "biz-mkt-ecom", keys: ["kinh doanh", "marketing", "thuong mai dien tu", "ban hang", "truyen thong thuong hieu", "ecom"] },
+    { id: "logistics-scm", keys: ["logistics", "chuoi cung ung", "xuat nhap khau", "kho van", "cang"] },
+    { id: "law", keys: ["luat", "phap ly", "toa an", "hop dong", "luat su"] },
+    { id: "education", keys: ["su pham", "giao vien", "giang vien", "dao tao", "day hoc", "giao duc"] },
+    { id: "psych-social", keys: ["tam ly", "cong tac xa hoi", "tham van", "tinh than"] },
+    { id: "healthcare-bio", keys: ["y khoa", "bac si", "duoc", "y duoc", "suc khoe", "dieu duong", "benh vien"] },
+    { id: "arch-space", keys: ["kien truc", "noi that", "xay dung", "khong gian", "cong trinh"] },
+    { id: "graphic-uiux", keys: ["do hoa", "ui", "ux", "giao dien", "thiet ke", "ve"] },
+    { id: "media-content", keys: ["truyen thong", "bao chi", "noi dung", "content", "quay dung", "video"] }
+];
+
+function findMatchedCareers(normQ) {
+    const matchedIds = new Set();
+    careerKeywordsMap.forEach(entry => {
+        if (entry.keys.some(k => normQ.includes(k))) {
+            matchedIds.add(entry.id);
+        }
+    });
+    return careersData.filter(c => matchedIds.has(c.id));
+}
+
+function buildAiCareerReply(rawText) {
+    const normQ = normalizeText(rawText);
+
+    // 1. Hỏi kết quả trắc nghiệm
+    if (normQ.includes("trac nghiem") || normQ.includes("quiz") || normQ.includes("ket qua") || normQ.includes("diem cua toi") || normQ.includes("toi hop")) {
+        const answeredCount = userAnswers.filter(x => x !== null).length;
+        if (answeredCount === 0) {
+            return "Bạn chưa trả lời câu nào ở Tab 1. Bạn hãy làm 10 câu tình huống ở 'Khám phá & Định hướng' rồi quay lại hỏi mình nhé, mình sẽ phân tích chi tiết giúp bạn!";
+        }
+        const tempScores = { tech: 0, eng: 0, biz: 0, social: 0, creative: 0 };
+        wizardQuestions10.forEach((item, i) => {
+            const chosen = userAnswers[i];
+            if (chosen !== null && item.options[chosen]) {
+                tempScores[item.options[chosen].group] += 1;
+            }
+        });
+        const sorted = Object.entries(tempScores)
+            .filter(([, val]) => val > 0)
+            .sort((a, b) => b[1] - a[1]);
+
+        const topSummary = sorted
+            .map(([k, v]) => `• ${groupMeta[k].title}: ${v}/10 câu`)
+            .join("\n");
+        const bestKey = sorted[0][0];
+        const suggestedCareers = careersData
+            .filter(c => c.group === bestKey)
+            .map(c => c.name)
+            .join(", ");
+
+        return `Bạn đã hoàn thành ${answeredCount}/10 câu. Tỷ lệ thiên hướng hiện tại của bạn:\n${topSummary}\n\nNhóm nổi bật nhất là "${groupMeta[bestKey].title}". Các ngành đáng cân nhắc gồm: ${suggestedCareers}.`;
+    }
+
+    // 2. Hỏi theo sở thích / tính cách tự nhiên
+    if (normQ.includes("thich ve") || normQ.includes("sang tao") || normQ.includes("dep") || normQ.includes("nghe thuat")) {
+        return "Nếu bạn thích thẩm mỹ, hình ảnh và sáng tạo, nhóm Thiết kế, Kiến trúc & Truyền thông rất hợp với bạn — gồm 3 hướng: Kiến trúc & Thiết kế không gian, Thiết kế đồ họa & UI/UX, và Truyền thông & Sản xuất nội dung.";
+    }
+    if (normQ.includes("huong noi") || normQ.includes("it noi") || normQ.includes("lam doc lap") || normQ.includes("yen tinh")) {
+        return "Nếu bạn thích làm việc tập trung, ít phải giao tiếp xã giao liên tục, bạn có thể xem xét: Phát triển phần mềm & Hệ thống, Trí tuệ nhân tạo & Khoa học dữ liệu, Toán ứng dụng - Phân tích định lượng hoặc Thiết kế đồ họa & UI/UX.";
+    }
+    if (normQ.includes("giao tiep") || normQ.includes("huong ngoai") || normQ.includes("nang dong") || normQ.includes("noi chuyen")) {
+        return "Nếu bạn thích tương tác với con người và không khí năng động, bạn có thể cân nhắc: Kinh doanh - Marketing và Thương mại điện tử, Truyền thông và Sản xuất nội dung, Giác dục và đào tạo hoặc Tâm lý học & Công tác xã hội.";
+    }
+
+    // 3. Tra cứu trực tiếp theo 16 ngành (hỗ trợ cả so sánh 2 ngành hoặc hỏi trường của ngành)
+    const matchedCareers = findMatchedCareers(normQ);
+
+    if (matchedCareers.length >= 2) {
+        const [c1, c2] = matchedCareers;
+        return `So sánh nhanh giữa "${c1.name}" và "${c2.name}":\n• ${c1.name}: ${c1.fitFor} Kỹ năng chính: ${c1.skills}\n• ${c2.name}: ${c2.fitFor} Kỹ năng chính: ${c2.skills}\n\nBạn có thể mở Tab 2 để xem bảng đối chiếu đầy đủ các tiêu chí của 2 ngành này nhé!`;
+    }
+
+    if (matchedCareers.length === 1) {
+        const c = matchedCareers[0];
+        const catalog = vnUniCatalog[c.id] || { bac: [], trung: [], nam: [] };
+
+        if (normQ.includes("mien bac") || normQ.includes("ha noi") || normQ.includes("thai nguyen") || normQ.includes("hai phong")) {
+            const unis = catalog.bac.map(u => `${u.name} (${u.loc})`).join(", ");
+            return `Các trường đào tạo "${c.name}" tiêu biểu ở Miền Bắc:\n• ${unis}`;
+        }
+        if (normQ.includes("mien trung") || normQ.includes("da nang") || normQ.includes("hue") || normQ.includes("nghe an") || normQ.includes("quy nhon")) {
+            const unis = catalog.trung.map(u => `${u.name} (${u.loc})`).join(", ");
+            return `Các trường đào tạo "${c.name}" tiêu biểu ở Miền Trung:\n• ${unis}`;
+        }
+        if (normQ.includes("mien nam") || normQ.includes("tp.hcm") || normQ.includes("sai gon") || normQ.includes("can tho")) {
+            const unis = catalog.nam.map(u => `${u.name} (${u.loc})`).join(", ");
+            return `Các trường đào tạo "${c.name}" tiêu biểu ở Miền Nam:\n• ${unis}`;
+        }
+        if (normQ.includes("truong") || normQ.includes("dai hoc") || normQ.includes("hoc o dau")) {
+            return `Gợi ý trường đào tạo "${c.name}" tại Việt Nam (Bắc → Nam):\n• ${c.vnUnis}`;
+        }
+
+        return `Thông tin tổng quan về ngành "${c.name}":\n• Hợp với ai: ${c.fitFor}\n• Công việc chính: ${c.tasks}\n• Kỹ năng cần có: ${c.skills}\n• Triển vọng: ${c.outlook}\n• Trường tiêu biểu: ${c.vnUnis}`;
+    }
+
+    // 4. Hỏi chung về khu vực Bắc - Trung - Nam hoặc danh sách 16 ngành
+    if (normQ.includes("16 nganh") || normQ.includes("cac nganh") || normQ.includes("danh sach nganh")) {
+        return "Hệ thống hiện phân tích 16 ngành chia thành 5 nhóm:\n1. Công nghệ & Dữ liệu (Phần mềm, AI & Data, ATTT & IoT)\n2. Kỹ thuật, Hàng không & Khoa học ứng dụng\n3. Kinh tế, Tài chính & Vận hành (Tài chính - Kế toán, Kinh doanh - MKT, Logistics)\n4. Pháp luật, Giáo dục, Sức khỏe & Xã hội\n5. Thiết kế, Kiến trúc & Truyền thông.";
+    }
+
+    if (normQ.includes("truong") || normQ.includes("dai hoc") || normQ.includes("bac") || normQ.includes("trung") || normQ.includes("nam")) {
+        return "Bạn muốn tìm trường cho ngành nào và ở miền nào (Miền Bắc, Miền Trung hay Miền Nam)? Ví dụ bạn gõ 'Trường ngành Luật ở miền Nam' hoặc mở Tab 3 để lọc đầy đủ nhé!";
+    }
+
+    // 5. Chào hỏi & gợi ý cách hỏi
+    if (normQ.includes("xin chao") || normQ.includes("hello") || normQ === "hi" || normQ.includes("chao")) {
+        return "Chào bạn! Đây là chat AI, bạn đang cần hỗ trợ vấn đề gì?";
+    }
+
+    return "Mình chưa bắt được từ khóa ngành/trường cụ thể trong câu này. Bạn thử hỏi rõ hơn một chút nhé, ví dụ:\n• 'Ngành Logistics làm những gì?'\n• 'So sánh Kỹ thuật Hàng không và Cơ khí tự động hóa'\n• 'Trường đào tạo Y Dược ở miền Trung'\n• 'Tóm tắt kết quả trắc nghiệm của tôi'";
+}
+// 6. TUYỂN DỤNG (CHỨC NĂNG ĐANG KHÓA)
+function initJobsPreview() {
+    const select = document.getElementById("job-career-filter");
+    if (!select) return;
+
+    select.innerHTML = `<option value="all">Tất cả ngành nghề</option>` +
+        careersData.map(c => `<option value="${c.id}">${c.name}</option>`).join("");
+}
+
+initJobsPreview();
+renderCurrentQuestion();
 initCompareSelects();
 renderCareers();
+initUniversities();
