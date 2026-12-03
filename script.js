@@ -214,103 +214,103 @@ function switchTab(tabId, btnElement) {
 
 const wizardQuestions10 = [
     {
-        q: "1. Khi nhận một chiếc hộp hay món đồ mới mua về, phản xạ đầu tiên của bạn thường là gì?",
+        q: "1. Lướt TikTok, YouTube hay Reels lúc rảnh, kiểu video nào dễ làm bạn dừng lại xem hết nhất?",
         options: [
-            { group: "tech", text: "Mở thử các tính năng thông minh và tìm cách cài đặt cho chạy mượt nhất." },
-            { group: "eng", text: "Quan sát cách các chi tiết khớp nối với nhau và xem nó vận hành ra sao." },
-            { group: "biz", text: "Tính xem mức giá bỏ ra có đáng giá và dùng được lâu dài hay không." },
-            { group: "social", text: "Đọc kỹ tờ hướng dẫn và lưu ý an toàn trước khi cho người khác dùng." },
-            { group: "creative", text: "Ngắm kiểu dáng, màu sắc và nghĩ xem đặt ở góc nào cho hài hòa." }
+            { group: "tech", text: "Mẹo hay trên điện thoại, máy tính hoặc mấy thứ giúp làm việc nhanh gọn hơn." },
+            { group: "eng", text: "Quá trình người ta chế tạo đồ vật, giải thích về máy móc hay thiên nhiên." },
+            { group: "biz", text: "Chuyện kinh doanh, cách người ta kiếm tiền, bán hàng hoặc quản lý chi tiêu." },
+            { group: "social", text: "Chuyện tâm lý, cách ứng xử giữa người với người hoặc mấy vụ tranh luận đời sống." },
+            { group: "creative", text: "Decor phòng, phối đồ, vẽ vời, quay dựng phim ảnh đẹp mắt." }
         ]
     },
     {
-        q: "2. Trong một buổi đi chơi xa cùng nhóm bạn, bạn hay tự nhiên đảm nhận việc gì?",
+        q: "2. Lỡ đi lạc ở một khu phố lạ hoặc trung tâm thương mại lớn, bạn thường tìm đường ra kiểu gì?",
         options: [
-            { group: "biz", text: "Giữ quỹ chung, cân đối chi tiêu và sắp xếp lịch trình cho kịp giờ." },
-            { group: "social", text: "Hỏi han xem mọi người có mệt hay thiếu gì không để hỗ trợ kịp thời." },
-            { group: "creative", text: "Tìm góc đẹp, canh ánh sáng để chụp ảnh và lưu giữ kỷ niệm cho cả nhóm." },
-            { group: "tech", text: "Tra bản đồ, tìm đường đi tối ưu và lưu sẵn thông tin cần thiết trên điện thoại." },
-            { group: "eng", text: "Kiểm tra đồ đạc, xe cộ và chuẩn bị phương án dự phòng nếu thời tiết đổi." }
+            { group: "tech", text: "Mở ngay bản đồ trên điện thoại, định vị xem mình đang đứng ở đâu rồi đi theo chỉ dẫn." },
+            { group: "social", text: "Quay sang hỏi bảo vệ hoặc người đi đường gần đó cho nhanh và đỡ tốn thời gian." },
+            { group: "eng", text: "Nhìn biển chỉ dẫn, sơ đồ lối đi và nhớ lại hướng lúc nãy mình vừa rẽ vào." },
+            { group: "creative", text: "Để ý mấy cửa hàng, bảng hiệu hoặc góc trang trí nổi bật để nhận ra dấu vết quen." },
+            { group: "biz", text: "Tìm lối gần cửa ra vào chính hoặc khu đông người qua lại nhất." }
         ]
     },
     {
-        q: "3. Khi cả nhóm đang tranh luận mà chưa thống nhất được, bạn thường làm gì?",
+        q: "3. Khi đọc thấy một tin đồn hay drama đang rầm rộ trên mạng xã hội, phản ứng của bạn là gì?",
         options: [
-            { group: "social", text: "Nhắc lại nguyên tắc chung đã thống nhất từ đầu để mọi người xét công bằng." },
-            { group: "tech", text: "Chia nhỏ vấn đề thành từng phần rõ ràng rồi gỡ lần lượt từng nút thắt." },
-            { group: "biz", text: "Hỏi xem phương án nào đem lại kết quả thực tế và khả thi nhất lúc này." },
-            { group: "creative", text: "Gợi ý một cách tiếp cận mới mẻ hơn thay vì lặp lại hai hướng cũ." },
-            { group: "eng", text: "Đưa ra các số liệu hoặc dẫn chứng cụ thể để kiểm tra xem bên nào hợp lý hơn." }
+            { group: "social", text: "Đặt mình vào vị trí người trong cuộc để hiểu vì sao họ lại hành xử như vậy." },
+            { group: "eng", text: "Tìm nguồn gốc thông tin, đối chiếu bằng chứng xem thật giả thế nào rồi mới tin." },
+            { group: "biz", text: "Nhìn xem ai đang được lợi hoặc mất gì sau câu chuyện ồn ào này." },
+            { group: "tech", text: "Lần theo dòng thời gian từng mốc sự kiện để ghép lại toàn bộ diễn biến." },
+            { group: "creative", text: "Chú ý tới mấy ảnh chế, video bắt trend hoặc cách mọi người kể lại câu chuyện đó." }
         ]
     },
     {
-        q: "4. Nếu có một buổi chiều rảnh hoàn toàn và không bị ai làm phiền, bạn dễ bị cuốn vào việc nào nhất?",
+        q: "4. Đi xem phim ở rạp hoặc xem một buổi biểu diễn trực tiếp một mình, bạn thường thích chọn chỗ ngồi ra sao?",
         options: [
-            { group: "creative", text: "Sắp xếp lại góc phòng, phối đồ hoặc chỉnh sửa một đoạn video/hình ảnh." },
-            { group: "eng", text: "Lắp ráp, sửa chữa một món đồ hoặc tìm hiểu vì sao một hiện tượng lại xảy ra." },
-            { group: "tech", text: "Mày mò một ứng dụng mới hoặc tìm mẹo làm gọn những thao tác lặp đi lặp lại." },
-            { group: "social", text: "Trò chuyện sâu với một người bạn hoặc đọc những câu chuyện về đời sống con người." },
-            { group: "biz", text: "Lên danh sách mục tiêu tháng tới và tính toán kế hoạch tiết kiệm, chi tiêu." }
+            { group: "eng", text: "Chỗ giữa trung tâm để góc nhìn thẳng, âm thanh và hình ảnh cân đối nhất." },
+            { group: "creative", text: "Chỗ nhìn bao quát được cả sân khấu, ánh sáng lẫn không gian xung quanh." },
+            { group: "tech", text: "Chỗ gần lối đi, dễ ra vào và đặt đồ đạc gọn mà không vướng ai." },
+            { group: "social", text: "Không thích đi một mình, sẽ rủ thêm bạn đi cùng hoặc ngồi những chỗ đông vui." },
+            { group: "biz", text: "Hạng ghế có mức giá hợp lý nhất so với trải nghiệm nhận được." }
         ]
     },
     {
-        q: "5. Khi xem một bộ phim hoặc một sự kiện lớn, chi tiết nào dễ khiến bạn chú ý hơn cả?",
+        q: "5. Đi mua một món đồ hơi đắt tiền một chút, bạn hay cân nhắc điều gì đầu tiên?",
         options: [
-            { group: "creative", text: "Bối cảnh, màu sắc khung hình và cách câu chuyện chạm tới cảm xúc." },
-            { group: "biz", text: "Cách ban tổ chức thu hút khán giả và vận hành mọi thứ trơn tru." },
-            { group: "eng", text: "Độ chân thực của các chi tiết vật lý, chuyển động và bối cảnh thực tế." },
-            { group: "tech", text: "Cách các hiệu ứng, hệ thống điều phối phía sau hoạt động nhịp nhàng." },
-            { group: "social", text: "Cách các nhân vật ứng xử với nhau và thông điệp dành cho cộng đồng." }
+            { group: "biz", text: "Giá này có hời không, dùng được bao lâu và có đáng bỏ tiền ra không." },
+            { group: "creative", text: "Kiểu dáng, màu sắc nhìn có ưng mắt và hợp gu của mình không." },
+            { group: "eng", text: "Chất liệu có chắc chắn, bền bỉ và hoạt động ổn định không." },
+            { group: "tech", text: "Có tính năng gì tiện lợi, thông minh giúp mình đỡ tốn công hơn không." },
+            { group: "social", text: "Người thân hay bạn bè dùng rồi đánh giá thế nào, có an toàn không." }
         ]
     },
     {
-        q: "6. Điều gì dễ làm bạn cảm thấy khó chịu nhất khi làm việc chung với người khác?",
+        q: "6. Lúc làm bài tập nhóm ở trường, kiểu thành viên nào làm bạn mệt mỏi nhất?",
         options: [
-            { group: "eng", text: "Làm việc ước chừng, thiếu kiểm chứng và bỏ qua những sai số nhỏ." },
-            { group: "social", text: "Thiếu tôn trọng quy tắc chung hoặc không lắng nghe ý kiến của người khác." },
-            { group: "creative", text: "Bắt buộc phải làm y hệt khuôn mẫu cũ mà không được thử nét riêng." },
-            { group: "biz", text: "Bàn bạc kéo dài nhưng không chốt được mục tiêu hay hiệu quả rõ ràng." },
-            { group: "tech", text: "Quy trình rườm rà, thủ công trong khi hoàn toàn có thể làm gọn hơn." }
+            { group: "eng", text: "Làm qua loa cho xong, sai số hay thiếu chi tiết cũng tặc lưỡi bỏ qua." },
+            { group: "social", text: "Tự ý làm theo ý mình mà không hỏi ý kiến hay tôn trọng cả nhóm." },
+            { group: "creative", text: "Cứ bắt làm y chang mẫu cũ năm ngoái, không cho thử ý tưởng mới." },
+            { group: "biz", text: "Họp bàn mãi mà không ai chịu chốt việc và không rõ bao giờ xong." },
+            { group: "tech", text: "Cứ làm thủ công rườm rà trong khi có cách làm nhanh hơn gấp mấy lần." }
         ]
     },
     {
-        q: "7. Khi chuẩn bị giải thích một ý tưởng mới cho người khác hiểu, bạn hay bắt đầu từ đâu?",
+        q: "7. Khi ngồi vào một quán cà phê hoặc thư viện để học bài, bạn hay chọn chỗ như thế nào?",
         options: [
-            { group: "social", text: "Lấy ví dụ gần gũi với đời sống để người nghe thấy dễ đồng cảm và dễ hiểu." },
-            { group: "tech", text: "Vẽ sơ đồ các bước đi từ đầu vào đến kết quả cuối cùng thật mạch lạc." },
-            { group: "biz", text: "Nêu thẳng lợi ích đạt được và lý do vì sao nên thực hiện ngay." },
-            { group: "eng", text: "Giải thích nguyên lý cốt lõi và những điều kiện cần để ý tưởng vận hành được." },
-            { group: "creative", text: "Cho xem hình ảnh minh họa hoặc phác thảo trực quan để người nghe hình dung." }
+            { group: "creative", text: "Chỗ có ánh sáng đẹp, decor dễ chịu để ngồi có cảm hứng hơn." },
+            { group: "tech", text: "Chỗ gần ổ cắm điện, Wi-Fi mạnh và bàn đủ rộng để bày đồ dùng." },
+            { group: "eng", text: "Góc yên tĩnh, ít tiếng ồn và ngồi vững chãi để tập trung sâu." },
+            { group: "social", text: "Chỗ dễ nhìn mọi thứ, có người xung quanh hoặc nhắn rủ thêm bạn ra ngồi cùng." },
+            { group: "biz", text: "Chỗ thuận tiện đi lại, gọi nước nhanh và không bị giới hạn thời gian ngồi." }
         ]
     },
     {
-        q: "8. Nếu được giao tổ chức một gian hàng nhỏ ở hội chợ trường, bạn muốn phụ trách khâu nào?",
+        q: "8. Bình thường bạn hay ghi nhớ và sắp xếp lịch học, việc cần làm theo cách nào?",
         options: [
-            { group: "biz", text: "Tính giá bán, nhập hàng vừa đủ và mời gọi khách ghé qua ủng hộ." },
-            { group: "creative", text: "Trang trí bảng hiệu, bày biện gian hàng sao cho bắt mắt từ xa." },
-            { group: "tech", text: "Làm bảng ghi nhận đơn hàng nhanh và theo dõi món nào bán chạy nhất." },
-            { group: "eng", text: "Dựng khung gian hàng chắc chắn, đi dây điện và sắp xếp đồ đạc an toàn." },
-            { group: "social", text: "Đón tiếp khách, tư vấn tận tình và xử lý êm đẹp nếu có sự cố phát sinh." }
+            { group: "tech", text: "Dùng app nhắc việc, lịch trên điện thoại hoặc bảng theo dõi tự động." },
+            { group: "creative", text: "Dùng sổ tay, bút highlight nhiều màu hoặc dán giấy note cho sinh động." },
+            { group: "biz", text: "Ưu tiên việc nào quan trọng hoặc gấp nhất thì làm trước cho kịp deadline." },
+            { group: "eng", text: "Chia thời gian theo từng khung giờ cố định và làm đúng theo trình tự." },
+            { group: "social", text: "Nhắc chéo với bạn bè hoặc học cùng nhau để có người đôn đốc." }
         ]
     },
     {
-        q: "9. Khi đứng trước một lựa chọn quan trọng, bạn thường tin vào điều gì nhiều hơn?",
+        q: "9. Khi phải tự đưa ra một quyết định quan trọng cho bản thân, bạn hay dựa vào đâu?",
         options: [
-            { group: "eng", text: "Những bằng chứng đã được kiểm nghiệm rõ ràng và ít rủi ro bất ngờ." },
-            { group: "biz", text: "Sự cân đối giữa công sức bỏ ra và cơ hội mở rộng về sau." },
-            { group: "creative", text: "Cảm giác hài hòa và sự hứng khởi khi mình được tự do thể hiện." },
-            { group: "social", text: "Sự đúng đắn về nguyên tắc và tác động tích cực tới những người xung quanh." },
-            { group: "tech", text: "Tính hợp lý của cả hệ thống và khả năng nâng cấp được trong tương lai." }
+            { group: "eng", text: "Những gì thực tế đã chứng minh rõ ràng, chắc ăn và ít rủi ro." },
+            { group: "biz", text: "Xem đường nào mở ra nhiều cơ hội tốt và xứng đáng với công sức bỏ ra." },
+            { group: "creative", text: "Cảm giác hào hứng của bản thân xem mình có thực sự thích làm điều đó không." },
+            { group: "social", text: "Xem lựa chọn đó có hợp tình hợp lý và tốt cho những người xung quanh không." },
+            { group: "tech", text: "Sắp xếp mọi thứ theo trình tự logic xem đường đi nào trơn tru nhất." }
         ]
     },
     {
-        q: "10. Sau khi hoàn thành một việc tốn nhiều công sức, cảm giác nào khiến bạn vui nhất?",
+        q: "10. Tự nhiên nhận được một tin nhắn nhờ vả gấp lúc đang bận, bạn thường xử lý sao?",
         options: [
-            { group: "tech", text: "Mọi thứ tự vận hành trơn tru mà không cần phải canh sửa liên tục." },
-            { group: "social", text: "Thấy người khác nhận được giá trị thiết thực và yên tâm hơn nhờ mình." },
-            { group: "eng", text: "Mọi thông số và chi tiết khớp chính xác như tính toán ban đầu." },
-            { group: "creative", text: "Nhìn thành quả có nét thẩm mỹ riêng và không bị trộn lẫn với số đông." },
-            { group: "biz", text: "Kết quả vượt mục tiêu đề ra và tối ưu được nguồn lực ban đầu." }
+            { group: "social", text: "Hỏi kỹ xem họ đang cần gấp tới mức nào rồi cố gắng thu xếp hỗ trợ." },
+            { group: "tech", text: "Xem việc đó có làm nhanh trên máy/ điện thoại được không rồi gửi lại luôn." },
+            { group: "eng", text: "Kiểm tra lại thông tin người gửi đưa có đủ và chính xác chưa rồi mới làm." },
+            { group: "biz", text: "Cân nhắc xem có ảnh hưởng tới lịch trình hiện tại của mình không trước khi nhận." },
+            { group: "creative", text: "Cố gắng làm hoàn hảo, không muốn gửi đại một sản phẩm sơ sài dù hơi gấp." }
         ]
     }
 ];
