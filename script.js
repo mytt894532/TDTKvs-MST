@@ -573,22 +573,22 @@ const vnUniCatalog = {
             { name: "Trường Đại học Bách Khoa - Đại học Đà Nẵng", loc: "Đà Nẵng" },
             { name: "Trường đại học Duy Tân", loc: "Đà Nẵng" },
             { name: "Trường đại học FPT Đà Nẵng", loc: "Đà Nẵng" },
-            { name: "ĐH Quy Nhơn", loc: "Bình Định" }
+            { name: "Đại học Quy Nhơn", loc: "Bình Định" }
         ],
         nam: [
             { name: "Trường Đại học Công nghệ Thông tin – ĐHQG TP.HCM", loc: "TP.HCM" },
             { name: "Trường Đại học Bách khoa – ĐHQG TP.HCM", loc: "TP.HCM" },
             { name: "Trường Đại học Khoa học Tự nhiên – ĐHQG TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Sư phạm Kỹ thuật TP.HCM", loc: "TP.HCM" },
+            { name: "Trường đại học Sư phạm Kỹ thuật TP.HCM", loc: "TP.HCM" },
             { name: "Trường Đại học Tôn Đức Thắng", loc: "TP.HCM" },
-            { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
+            { name: "Đại học Cần Thơ", loc: "Cần Thơ" }
         ]
     },
     "ai-data": {
         bac: [
             { name: "Đại học Bách khoa Hà Nội", loc: "Hà Nội" },
             { name: "Đại học Kinh tế quốc dân", loc: "Hà Nội" },
-            { name: "Đại học Khoa học tự nhiên - ĐHQGHN", loc: "Hà Nội" },
+            { name: "Trường đại học Khoa học tự nhiên - ĐHQGHN", loc: "Hà Nội" },
             { name: "Trường đại học Công nghệ - ĐHQGHN", loc: "Hà Nội" }
         ],
         trung: [
@@ -600,18 +600,18 @@ const vnUniCatalog = {
             { name: "Trường Đại học Khoa học Tự nhiên – ĐHQG TP.HCM", loc: "TP.HCM" },
             { name: "Trường Đại học Công nghệ Thông tin – ĐHQG TP.HCM", loc: "TP.HCM" },
             { name: "Trường Đại học Bách khoa – ĐHQG TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Kinh tế TP.HCM (UEH)", loc: "TP.HCM & Vĩnh Long" },
-            { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
+            { name: "Đại học Kinh tế TP.HCM", loc: "TP.HCM & Vĩnh Long" },
+            { name: "Đại học Cần Thơ", loc: "Cần Thơ" }
         ]
     },
     "sec-iot": {
         bac: [
             { name: "Học viện Kỹ thuật Mật mã", loc: "Hà Nội" },
-            { name: "ĐH Bách khoa Hà Nội", loc: "Hà Nội" },
+            { name: "Đại họcBách khoa Hà Nội", loc: "Hà Nội" },
             { name: "Học viện Công nghệ Bưu chính Viễn thông", loc: "Hà Nội" }
         ],
         trung: [
-            { name: "ĐH Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường đại học Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" },
             { name: "ĐH Công nghệ Thông tin và Truyền thông Việt - Hàn", loc: "Đà Nẵng" }
         ],
         nam: [
