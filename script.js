@@ -712,130 +712,179 @@ const vnUniCatalog = {
     },
     "logistics-scm": {
         bac: [
-            { name: "ĐH Hàng hải Việt Nam", loc: "Hải Phòng" },
-            { name: "ĐH Kinh tế Quốc dân", loc: "Hà Nội" },
-            { name: "ĐH Ngoại thương", loc: "Hà Nội" },
-            { name: "ĐH Giao thông Vận tải", loc: "Hà Nội" }
+            { name: "Trường đại học Hàng hải Việt Nam", loc: "Hải Phòng" },
+            { name: "Đại học Kinh tế Quốc dân", loc: "Hà Nội" },
+            { name: "Trường đại học Ngoại thương", loc: "Hà Nội" },
+            { name: "Trường đại học Giao thông Vận tải", loc: "Hà Nội" },
+            { name: "Trường đại học Thương mại", loc: "Hải Phòng" },
+            { name: "Học viện Tài chính", loc: "Hải Phòng" },
+            { name: "Trường đại học Công nghiệp Hà Nội", loc: "Hải Phòng" }
         ],
         trung: [
-            { name: "ĐH Kinh tế - ĐH Đà Nẵng", loc: "Đà Nẵng" },
-            { name: "ĐH Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" }
+            { name: "Trường đại học Kinh tế - Đại học Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường đại học Bách khoa - Đại học Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường đại học Quy Nhơn", loc: "Bình Định" }
         ],
         nam: [
-            { name: "ĐH Giao thông Vận tải TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Kinh tế TP.HCM (UEH)", loc: "TP.HCM" },
-            { name: "ĐH Bách khoa - ĐHQG TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Quốc tế - ĐHQG TP.HCM", loc: "TP.HCM" }
+            { name: "Trường đại học Giao thông Vận tải TP.HCM", loc: "TP.HCM" },
+            { name: "Đại học Kinh tế TP.HCM", loc: "TP.HCM" },
+            { name: "Trường đại học Bách khoa - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Trường đại học Quốc tế - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Trường Đại học Ngoại thương (Cơ sở 2)", loc: "TP.HCM" },
+            { name: "Trường Đại Học Giao Thông Vận Tải (Cơ sở 2)", loc: "TP.HCM" },
+            { name: "Trường Đại Học Bà Rịa – Vũng Tàu", loc: "Bà Rịa Vũng Tàu" },
+            { name: "Đại Học Cần Thơ", loc: "Cần Thơ" },
         ]
     },
     "law": {
         bac: [
-            { name: "ĐH Luật Hà Nội", loc: "Hà Nội" },
-            { name: "Trường ĐH Luật - ĐHQGHN", loc: "Hà Nội" },
-            { name: "Học viện Tòa án", loc: "Hà Nội" }
+            { name: "Trường đại học Luật Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Luật - ĐHQGHN", loc: "Hà Nội" },
+            { name: "Học viện Tòa án", loc: "Hà Nội" },
+            { name: "Học viện Ngoại giao", loc: "Hà Nội" },
+            { name: "trường đại học Kiểm Sát Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Nội Vụ Hà Nội", loc: "Hà Nội" },
+            { name: "Học viện Biên Phòng", loc: "Hà Nội" },
+            { name: "Trường đại học thủ đô Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Khoa học - Đại học Thái Nguyên", loc: "Thái Nguyên" },
+            { name: "Trường đại học Thái Bình", loc: "Thái Bình" }
         ],
         trung: [
-            { name: "ĐH Vinh", loc: "Nghệ An" },
-            { name: "ĐH Luật - ĐH Huế", loc: "Huế" },
-            { name: "ĐH Kinh tế - ĐH Đà Nẵng", loc: "Đà Nẵng" }
+            { name: "Đại học Vinh", loc: "Nghệ An" },
+            { name: "Trường đại học Luật - Đại học Huế", loc: "Huế" },
+            { name: "Trường đại học Kinh tế - Đại học Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Đại học Hà Tĩnh", loc: "Hà Tĩnh" },
+            { name: "Trường đại học Quy Nhơn", loc: "Bình Định" },
+            { name: "Trường đại học Đà Lạt", loc: "Lâm Đồng" }
         ],
         nam: [
-            { name: "ĐH Luật TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Kinh tế - Luật - ĐHQG TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Cần Thơ", loc: "Cần Thơ" }
+            { name: "Trường đại học Luật TPHCM", loc: "TP.HCM" },
+            { name: "Trường đại học Kinh tế - Luật - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Đại học Cần Thơ", loc: "Cần Thơ" },
+            { name: "Trường đại học Sài Gòn", loc: "TP.HCM" },
+            { name: "Trường đại học Tôn Đức Thắng", loc: "TP.HCM" },
+            { name: "Trường Đại học An Giang - ĐHQG TP.HCM", loc: "An Giang" }
         ]
     },
     "education": {
         bac: [
-            { name: "ĐH Sư phạm Hà Nội", loc: "Hà Nội" },
-            { name: "ĐH Giáo dục - ĐHQGHN", loc: "Hà Nội" },
-            { name: "ĐH Sư phạm - ĐH Thái Nguyên", loc: "Thái Nguyên" },
-            { name: "ĐH Sư phạm Hà Nội 2", loc: "Vĩnh Phúc" }
+            { name: "Trường đại học Sư phạm Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Giáo dục - ĐHQGHN", loc: "Hà Nội" },
+            { name: "Trường đại học Sư phạm - Đại học Thái Nguyên", loc: "Thái Nguyên" },
+            { name: "Trường đại học Hải Phòng", loc: "Hải Phòng" },
+            { name: "Trường đại học thủ đô Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Sư phạm Hà Nội 2", loc: "Vĩnh Phúc" }
         ],
         trung: [
-            { name: "ĐH Vinh", loc: "Nghệ An" },
-            { name: "ĐH Sư phạm - ĐH Huế", loc: "Huế" },
-            { name: "ĐH Sư phạm - ĐH Đà Nẵng", loc: "Đà Nẵng" },
-            { name: "ĐH Quy Nhơn", loc: "Bình Định" },
-            { name: "ĐH Tây Nguyên", loc: "Đắk Lắk" }
+            { name: "Đại học Vinh", loc: "Nghệ An" },
+            { name: "Trường đại học Sư phạm Kỹ thuật Vinh", loc: "Nghệ An" },
+            { name: "Trường đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng", loc: "Nghệ An" },
+            { name: "Trường đại học Phú Yên", loc: "Phú Yên" },
+            { name: "Trường đại học Sư phạm - Đại học Huế", loc: "Huế" },
+            { name: "Trường đại học Sư phạm - Đại học Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường đại học Quy Nhơn", loc: "Bình Định" },
+            { name: "Trường đại học Tây Nguyên", loc: "Đắk Lắk" },
+            { name: "Trường đại học Đà Lạt", loc: "Lâm Đồng" }
         ],
         nam: [
-            { name: "ĐH Sư phạm TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Sài Gòn", loc: "TP.HCM" },
-            { name: "ĐH Cần Thơ", loc: "Cần Thơ" },
-            { name: "ĐH Đồng Tháp", loc: "Đồng Tháp" },
-            { name: "ĐH An Giang - ĐHQG TP.HCM", loc: "An Giang" }
+            { name: "Trường đại học Sư phạm TP.HCM", loc: "TP.HCM" },
+            { name: "Trường đại học Sài Gòn", loc: "TP.HCM" },
+            { name: "Đại Học Cần Thơ", loc: "Cần Thơ" },
+            { name: "Trường đại học Đồng Tháp", loc: "Đồng Tháp" },
+            { name: "Trường Đại học Sư phạm Thể dục Thể thao TP.HCM", loc: "TP.HCM" },
+            { name: "Trường đại học Kiên Giang", loc: "Kiên Giang" },
+            { name: "Trường Đại học An Giang - ĐHQG TP.HCM", loc: "An Giang" }
         ]
     },
     "psych-social": {
         bac: [
-            { name: "ĐH Khoa học Xã hội và Nhân văn - ĐHQGHN", loc: "Hà Nội" },
-            { name: "ĐH Sư phạm Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Y Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Khoa học Xã hội và Nhân văn - ĐHQGHN", loc: "Hà Nội" },
+            { name: "Trường đại học Sư phạm Hà Nội", loc: "Hà Nội" },
+            { name: "Trường Đại học Thủ Đô Hà Nội", loc: "Hà Nội" },
+            { name: "Học viện Phụ Nữ Việt Nam", loc: "Hà Nội" },
             { name: "Học viện Thanh thiếu niên Việt Nam", loc: "Hà Nội" }
         ],
         trung: [
-            { name: "ĐH Khoa học - ĐH Huế", loc: "Huế" },
-            { name: "ĐH Sư phạm - ĐH Đà Nẵng", loc: "Đà Nẵng" },
-            { name: "ĐH Đà Lạt", loc: "Lâm Đồng" }
+            { name: "Trường Y Dược - Đại học Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường đại học Sư phạm - Đại học Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường đại học Khoa học - Đại học Huế", loc: "Huế" },
+            { name: "Trường đại học Yersin Đà Lạt", loc: "Lâm Đồng" },
+            { name: "Trường đại học Đà Lạt", loc: "Lâm Đồng" }
         ],
         nam: [
-            { name: "ĐH Khoa học Xã hội và Nhân văn - ĐHQG TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Sư phạm TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Mở TP.HCM", loc: "TP.HCM" }
+            { name: "Trường đại học Khoa học Xã hội và Nhân văn - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Trường đại học Sư phạm TP.HCM", loc: "TP.HCM" },
+            { name: "Trường đại học Mở TP.HCM", loc: "TP.HCM" },
+            { name: "Trường đại học Sài Gòn", loc: "TP.HCM" },
+            { name: "Đại học RMIT", loc: "TP.HCM" },
+            { name: "Trường đại Học Y Dược Cần Thơ", loc: "Cần Thơ" }
         ]
     },
     "healthcare-bio": {
         bac: [
-            { name: "ĐH Y Hà Nội", loc: "Hà Nội" },
-            { name: "ĐH Dược Hà Nội", loc: "Hà Nội" },
-            { name: "ĐH Y - Dược - ĐH Thái Nguyên", loc: "Thái Nguyên" },
-            { name: "ĐH Y Dược Hải Phòng", loc: "Hải Phòng" },
-            { name: "ĐH Y Dược Thái Bình", loc: "Thái Bình" }
+            { name: "Trường đại học Y Hà Nội", loc: "Hà Nội" },
+            { name: "Học viện Quân y", loc: "Hà Nội" },
+            { name: "Trường đại học Dược Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Y Dược - ĐHQGHN", loc: "Hà Nội" },
+            { name: "Học viện Y Dược Học Cổ Truyền Việt Nam", loc: "Hà Nội" },
+            { name: "Trường đại học Y Dược - Đại học Thái Nguyên", loc: "Thái Nguyên" },
+            { name: "Trường đại học Y Dược Hải Phòng", loc: "Hải Phòng" },
+            { name: "Trường đại học Y Dược Thái Bình", loc: "Thái Bình" }
         ],
         trung: [
-            { name: "ĐH Y khoa Vinh", loc: "Nghệ An" },
-            { name: "ĐH Y - Dược - ĐH Huế", loc: "Huế" },
-            { name: "ĐH Kỹ thuật Y - Dược Đà Nẵng", loc: "Đà Nẵng" },
-            { name: "ĐH Tây Nguyên", loc: "Đắk Lắk" }
+            { name: "Trường đại học Y Khoa Vinh", loc: "Nghệ An" },
+            { name: "Trường đại học Y Dược - Đại học Huế", loc: "Huế" },
+            { name: "Trường đại học Kỹ thuật Y Dược Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường Y Dược - Đại học Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường đại học Tây Nguyên", loc: "Đắk Lắk" }
         ],
         nam: [
-            { name: "ĐH Y Dược TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Y khoa Phạm Ngọc Thạch", loc: "TP.HCM" },
-            { name: "Trường ĐH Khoa học Sức khỏe - ĐHQG TP.HCM", loc: "TP.HCM & Bình Dương" },
-            { name: "ĐH Y Dược Cần Thơ", loc: "Cần Thơ" }
+            { name: "Đại học Y Dược Thành phố Hồ Chí Minh", loc: "TP.HCM" },
+            { name: "Trường đại học Y khoa Phạm Ngọc Thạch", loc: "TP.HCM" },
+            { name: "Trường Đại học Y Dược Cần Thơ", loc: "Cần Thơ" },
+            { name: "Khoa Y – Đại học Quốc gia Thành phố Hồ Chí Minh", loc: "TP.HCM" },
+            { name: "Trường Y Dược – Đại học Trà Vinh", loc: "Trà Vinh" }
         ]
     },
     "arch-space": {
         bac: [
-            { name: "ĐH Kiến trúc Hà Nội", loc: "Hà Nội" },
-            { name: "ĐH Xây dựng Hà Nội", loc: "Hà Nội" }
+            { name: "Trường đại học Kiến Trúc Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Mở Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Xây Dựng Hà Nội", loc: "Hà Nội" }
         ],
         trung: [
-            { name: "ĐH Khoa học - ĐH Huế", loc: "Huế" },
-            { name: "ĐH Bách khoa - ĐH Đà Nẵng", loc: "Đà Nẵng" },
-            { name: "ĐH Kiến trúc Đà Nẵng", loc: "Đà Nẵng" }
+            { name: "Trường đại học Khoa học - Đại học Huế", loc: "Huế" },
+            { name: "Trường đại học Bách Khoa - Đại học Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường đại học Kiến Trúc Đà Nẵng", loc: "Đà Nẵng" },
+            { name: "Trường đại học Vinh", loc: "Nghệ An" }
         ],
         nam: [
-            { name: "ĐH Kiến trúc TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Bách khoa - ĐHQG TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Tôn Đức Thắng", loc: "TP.HCM" }
+            { name: "Trường đại học Kiến Trúc TPHCM", loc: "TP.HCM" },
+            { name: "Trường đại học Bách Khoa - ĐHQG TP.HCM", loc: "TP.HCM" },
+            { name: "Trường đại học Công nghệ Kỹ thuật TP.HCM", loc: "TP.HCM" },
+            { name: "Đại học Cần Thơ", loc: "Cần Thơ" },
+            { name: "Trường đại học Tôn Đức Thắng", loc: "TP.HCM" }
         ]
     },
     "graphic-uiux": {
         bac: [
-            { name: "ĐH Mỹ thuật Công nghiệp", loc: "Hà Nội" },
-            { name: "ĐH Kiến trúc Hà Nội", loc: "Hà Nội" },
-            { name: "ĐH FPT", loc: "Hà Nội" }
+            { name: "Trường đại học Mỹ Thuật Việt Nam", loc: "Hà Nội" },
+            { name: "Trường đại học Mỹ thuật Công nghiệp Hà Nội", loc: "Hà Nội" },
+            { name: "Học Viện Công Nghệ Bưu Chính Viễn Thông", loc: "Hà Nội" },
+            { name: "Trường đại học Kiến trúc Hà Nội", loc: "Hà Nội" },
+            { name: "Trường đại học Sư Phạm Nghệ Thuật Trung Ương", loc: "Hà Nội" }
         ],
         trung: [
-            { name: "ĐH Nghệ thuật - ĐH Huế", loc: "Huế" },
-            { name: "ĐH Kiến trúc Đà Nẵng", loc: "Đà Nẵng" }
+            { name: "Trường đại học Nghệ thuật - Đại học Huế", loc: "Huế" },
+            { name: "Trường Đại học FPT", loc: "Đà Nẵng" },
+            { name: "Trường Đại học Kiến trúc Đà Nẵng", loc: "Đà Nẵng & Bình Định" }
         ],
         nam: [
-            { name: "ĐH Kiến trúc TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Mỹ thuật TP.HCM", loc: "TP.HCM" },
-            { name: "ĐH Văn Lang", loc: "TP.HCM" },
-            { name: "ĐH FPT", loc: "TP.HCM & Cần Thơ" }
+            { name: "Trường đại học Kiến trúc TP.HCM", loc: "TP.HCM" },
+            { name: "Trường đại học Mỹ thuật TP.HCM", loc: "TP.HCM" },
+            { name: "Trường đại học Văn Lang", loc: "TP.HCM" },
+            { name: "Trường Đại học FPT", loc: "TP.HCM & Cần Thơ" }
         ]
     },
     "media-content": {
